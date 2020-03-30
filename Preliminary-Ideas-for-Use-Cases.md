@@ -7,8 +7,9 @@ As a User, I would like to...
 * Select a cell line or organism
 * Select a drug
 * Combine the mentioned search criteria: e. g. 
-** select an organism and get a list of genes or proteins that are mentioned most frequently together with it
-** select a gene and get a list of organisms mentioned together with it
-** select an organism and get a list of genes that the organism has
-** select a tissue (cell line) and get a list of genes that are expressed and vice versa
+  * select an organism and get a list of genes or proteins that are mentioned most frequently together with it
+  * select a gene and get a list of organisms mentioned together with it
+  * select an organism and get a list of genes that the organism has
+  * select a tissue (cell line) and get a list of genes that are expressed and vice versa
+  * select a virus type and get a list of other organisms or cell lines that are mentioned together with it
 * Have a visual representation of the number of mentions of genes, virus types etc
