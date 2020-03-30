@@ -1,0 +1,5 @@
+Welcome to the documentation wiki for the [[covidgraph Project|https://www.covidgraph.org]]!
+
+# Contents
+
+We'll be collecting [[use cases here|use-cases]] and more.
