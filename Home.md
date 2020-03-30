@@ -20,7 +20,7 @@ Download Riot or start the web app: https://about.riot.im/downloads
 When asked to login/signup: create a free account on the matrix.org homeserver
 Contact @mpreusse:matrix.org on Riot!
 (If this does not work you can contact us by email: martin.preusse@gmail.com)
-###Matrix and Riot Guide
+### Matrix and Riot Guide
 https://www.snoyman.com/blog/2018/05/guide-to-matrix-riot
 
 # Schema
