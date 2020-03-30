@@ -5,6 +5,7 @@ As a User, I would like to...
 * Select a gene symbol and get the protein it transcribes for and all the publictaions/patents that mention that protein (or vice versa - select a protein and get gene/s).
 * Select a virus type (H1N1, Mers-COV,...) from an ordered list and get all the publications/patents that mention it.
 * Select a cell line or organism
+* Select a drug
 * Combine the mentioned search criteria: e. g. 
 ** select an organism and get a list of genes or proteins that are mentioned most frequently together with it
 ** select a gene and get a list of organisms mentioned together with it
