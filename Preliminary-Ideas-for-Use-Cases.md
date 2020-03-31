@@ -13,3 +13,4 @@ As a researcher, I would like to...
   * select a tissue (cell line) and get a list of genes that are expressed and vice versa
   * select a virus type and get a list of other organisms or cell lines that are mentioned together with it
 * Have a visual representation of the number of mentions of genes, virus types etc
+* Be able to access full text of publications or patents via a link
