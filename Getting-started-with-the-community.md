@@ -23,6 +23,7 @@ We have a main room with everyone and a couple of sub groups for specific topics
 	- CovidGraph Data Sources
 	- CovidGraph Use Cases
 
+### Matrix and Riot Guide
 https://www.snoyman.com/blog/2018/05/guide-to-matrix-riot
 
 # Organization
