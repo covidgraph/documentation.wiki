@@ -1,12 +1,8 @@
 Welcome to the documentation wiki for the [[CovidGraph Project|https://covidgraph.org]]!
-
-# Welcome to the CovidGraph Community
+# Community
 Find out more about [getting started with the community](https://github.com/covidgraph/documentation/wiki/Getting-started-with-the-community) including how to sign up for Matrix and where to get help.
 
-
------------
-
-# Getting Started with CovidGraph
+# CovidGraph
 ## Connection Details
 The database is hosted on covid.petesis.com with a public read only user.
 
