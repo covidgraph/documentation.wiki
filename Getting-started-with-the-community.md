@@ -1,8 +1,6 @@
 # Communication
 
-We use Matrix to communicate. It's a free and federated Slack.
-
-Riot is the standard client for Matrix.
+We use Matrix to communicate. It's a free and federated Slack. Riot is the standard client for Matrix.
 
 How to get started:
 
@@ -16,7 +14,7 @@ It would help if you set your full name in your Riot profile and if you introduc
 
 # Structure on Matrix
 
-We have a main room with everyone and a couple of sub groups for specific topics. W try to organize and to make sure that everyone is in the right groups.
+We have a main room with everyone and a couple of sub groups for specific topics. We try to organize and to make sure that everyone is in the right groups.
 
 - CovidGraph (main room)
 	- CovidGraph Communication
@@ -25,6 +23,7 @@ We have a main room with everyone and a couple of sub groups for specific topics
 	- CovidGraph Data Sources
 	- CovidGraph Use Cases
 
+https://www.snoyman.com/blog/2018/05/guide-to-matrix-riot
 
 # Organization
 
