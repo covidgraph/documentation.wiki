@@ -20,7 +20,7 @@ A list of data sources is currently on https://ethercalc.org/3d1whloznieq
 ## Adding data
 [Adding your own data to the graph](https://github.com/covidgraph/documentation/wiki/Adding-your-own-data-to-the-graph)
 
-##Queries
+## Queries
 [Helpful Queries](https://github.com/covidgraph/documentation/blob/master/helpfull-queries.md)
 
 # Use Cases
