@@ -1,5 +1,4 @@
-## Thank you for contributing to the Covidgraph! 
-This file provides some guidelines on adding data to the project. 
+Thank you for contributing to the Covidgraph! This file provides some guidelines on adding data to the project. 
 Feel free to use the CovidGraph Data Sources room in Matrix for any further questions.
 
 ### 1. Check which data is already in the knowledge graph
