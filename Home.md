@@ -6,8 +6,6 @@ Find out more about [getting started with the community](https://github.com/covi
 ## Connection Details
 The database is hosted on covid.petesis.com with a public read only user.
 
-_Currently there is an issue with Chrome/Chromium and the SSL certificate. You cannot access the Neo4j Browser via HTTPS in Chrome._
-
 * Neo4j browser: **https://covid.petesis.com:7473**
 * Bolt URL: **bolt://covid.petesis.com:7687**
 * user: **public**
@@ -21,6 +19,9 @@ A list of data sources is currently on https://ethercalc.org/3d1whloznieq
 
 ## Adding data
 [Adding your own data to the graph](https://github.com/covidgraph/documentation/wiki/Adding-your-own-data-to-the-graph)
+
+##Queries
+[Helpful Queries](https://github.com/covidgraph/documentation/blob/master/helpfull-queries.md)
 
 # Use Cases
 [Preliminary ideas for use cases](https://github.com/covidgraph/documentation/wiki/Preliminary-Ideas-for-Use-Cases)
