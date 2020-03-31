@@ -23,8 +23,8 @@ The schema describes the structure of the graph data. The linked schema diagram 
 ## Data Sources
 A list of data sources is currently on https://ethercalc.org/3d1whloznieq
 
-## Adding your own data
-Adding your own data to the graph
+## Adding data
+[Adding your own data to the graph](https://github.com/covidgraph/documentation/wiki/Adding-your-own-data-to-the-graph)
 
 # Use Cases
 [Preliminary ideas for use cases](https://github.com/covidgraph/documentation/wiki/Preliminary-Ideas-for-Use-Cases)
