@@ -56,6 +56,7 @@ See [Preliminary ideas for use cases](https://github.com/covidgraph/documentatio
 
 ### Documentation 
 * Jamie Munro @jiros:matrix.org
+* Mark Collins @hlmxteam:matrix.org
 
 # Organization
 
