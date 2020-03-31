@@ -33,6 +33,7 @@ See [adding your own data to the graph](https://github.com/covidgraph/documentat
 * Darko Križić (Prodyna) @dkrizic:matrix.org
 
 ### Data Enrichment
+See [the wiki page on CovidGraph](https://github.com/covidgraph/documentation/wiki/CovidGraph)
 * Tim Bliemhel @tim.bleimehl:meet.dzd-ev.de 
 * Martin Preusse (Kaiser & Preusse) @mpreusse:matrix.org
 * Darko Križić (Prodyna) @dkrizic:matrix.org
