@@ -26,6 +26,14 @@ We have a main room with everyone and a couple of sub groups for specific topics
 ### Matrix and Riot Guide
 https://www.snoyman.com/blog/2018/05/guide-to-matrix-riot
 
+# Where to find help
+*     New Datasources: @tim.bleimehl:meet.dzd-ev.de @dkrizic:matrix.org
+*     Data Enrichment: @tim.bleimehl:meet.dzd-ev.de  @mpreusse:matrix.org @dkrizic:matrix.org
+*     Database Administration: @tim.bleimehl:meet.dzd-ev.de @mpreusse:matrix.org @dkrizic:matrix.org
+*     Communication: ?
+*     UI: @sebastian.mueller:matrix.org
+*     Website: @amorgner:matrix.org
+
 # Organization
 
 We have a Trello board to organize our work. 
