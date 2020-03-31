@@ -1,4 +1,6 @@
-Welcome to the documentation wiki for the [[covidgraph Project|https://covidgraph.org]]!
+Welcome to the documentation wiki for the [[CovidGraph Project|https://covidgraph.org]]!
+
+1. [Getting started with the community](https://github.com/covidgraph/documentation/wiki/Getting-started-with-the-community)
 
 # Getting Started
 The database is hosted on covid.petesis.com with a public read only user.
