@@ -27,13 +27,34 @@ We have a main room with everyone and a couple of sub groups for specific topics
 https://www.snoyman.com/blog/2018/05/guide-to-matrix-riot
 
 # Where to find help
-* New Datasources: @tim.bleimehl:meet.dzd-ev.de @dkrizic:matrix.org
-* Data Enrichment: @tim.bleimehl:meet.dzd-ev.de  @mpreusse:matrix.org @dkrizic:matrix.org
-* Database Administration: @tim.bleimehl:meet.dzd-ev.de @mpreusse:matrix.org @dkrizic:matrix.org
-* Communication: ?
-* UI: @sebastian.mueller:matrix.org
-* Website: @amorgner:matrix.org
-* Documentation @jiros:matrix.org
+### New Datasources
+See [adding your own data to the graph](https://github.com/covidgraph/documentation/wiki/Adding-your-own-data-to-the-graph)
+* Tim Bliemhel @tim.bleimehl:meet.dzd-ev.de 
+* Darko Križić (Prodyna) @dkrizic:matrix.org
+
+### Data Enrichment
+* Tim Bliemhel @tim.bleimehl:meet.dzd-ev.de 
+* Martin Preusse (Kaiser & Preusse) @mpreusse:matrix.org
+* Darko Križić (Prodyna) @dkrizic:matrix.org
+
+### Database Administration
+* Tim Bliemhel @tim.bleimehl:meet.dzd-ev.de 
+* Martin Preusse (Kaiser & Preusse) @mpreusse:matrix.org
+* Darko Križić (Prodyna) @dkrizic:matrix.org
+
+### Use Cases
+See [Preliminary ideas for use cases](https://github.com/covidgraph/documentation/wiki/Preliminary-Ideas-for-Use-Cases)
+* Juliane Zimmermann julizi:matrix.org
+* Christopher Hemberger @christopher.hemberger:matrix.org
+
+### User Interface
+* Sebastian Müller (yWorks) @sebastian.mueller:matrix.org
+
+### Covidgraph.org Website
+* Axel Morgner (Structr) @amorgner:matrix.org
+
+### Documentation 
+* Jamie Munro @jiros:matrix.org
 
 # Organization
 
