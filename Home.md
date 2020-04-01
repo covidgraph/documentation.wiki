@@ -8,7 +8,7 @@ Find out more about [CovidGraph](https://github.com/covidgraph/documentation/wik
 # Use Cases
 Initial use cases are being captured in [Preliminary ideas for use cases](https://github.com/covidgraph/documentation/wiki/Preliminary-Ideas-for-Use-Cases)
 
-# Data Presentation, Visualisation and User Interface
+# Data Presentation
 Find out more about [Data Presentation](https://github.com/covidgraph/documentation/wiki/Data-Presentation) including the Visual Graph Explorer sample application and theming.
 
 
