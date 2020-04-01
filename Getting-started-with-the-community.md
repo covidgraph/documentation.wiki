@@ -11,7 +11,6 @@ How to get started:
 
 It would help if you set your full name in your Riot profile and if you introduced yourself in the main room.
 
-
 # Structure on Matrix
 
 We have a main room with everyone and a couple of sub groups for specific topics. We try to organize and to make sure that everyone is in the right groups.
@@ -48,7 +47,8 @@ See [Preliminary ideas for use cases](https://github.com/covidgraph/documentatio
 * Juliane Zimmermann julizi:matrix.org
 * Christopher Hemberger @christopher.hemberger:matrix.org
 
-### User Interface
+### User Interface & Data Presentation
+See [Data Presentation] (https://github.com/covidgraph/documentation/wiki/Data-Presentation)
 * Sebastian Müller (yWorks) @sebastian.mueller:matrix.org
 
 ### Covidgraph.org Website
