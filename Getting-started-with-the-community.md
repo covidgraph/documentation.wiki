@@ -55,6 +55,7 @@ See [Data Presentation](https://github.com/covidgraph/documentation/wiki/Data-Pr
 * Axel Morgner (Structr) @amorgner:matrix.org
 
 ### Documentation 
+See [Conventions](https://github.com/covidgraph/documentation/wiki/Conventions)
 * Jamie Munro @jiros:matrix.org
 * Mark Collins @hlmxteam:matrix.org
 
