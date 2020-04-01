@@ -3,7 +3,7 @@ The Visual Graph Explorer is sample application that can be used as a template t
 https://github.com/covidgraph/visual-graph-explorer
 
 # Theme and User Interface 
-In order to create a consistent look and feel for the CovidGraph Project please use the [Dore jQuery - Bootstrap 4 Admin Template](https://covidgraph.org/Dore-JQuery-Admin-Dashboard-2.3.1/Html/Source/src/Dashboard.Default.html)
+In order to create a consistent look and feel for the CovidGraph Project please use the [Dore jQuery Admin Dashboard Template](https://covidgraph.org/Dore-JQuery-Admin-Dashboard-2.3.1/Html/Source/src/Dashboard.Default.html)
 This theme was chosen because it's very clean, can be modified (light/dark themes/colors, border radius, even LTR/RTL, Bootstrap 4) and comes in 4 variants (jQuery, Vue, Angular and React). 
 
 The theme licence Regular License allows for use "_by you or one client, in a single end product which end users are not charged for._"
