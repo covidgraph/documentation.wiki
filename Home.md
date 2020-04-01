@@ -9,7 +9,6 @@ Find out more about [CovidGraph](https://github.com/covidgraph/documentation/wik
 [Preliminary ideas for use cases](https://github.com/covidgraph/documentation/wiki/Preliminary-Ideas-for-Use-Cases)
 
 
-# Data Visualisations
 
 
 
