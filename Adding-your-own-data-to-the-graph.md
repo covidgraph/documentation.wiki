@@ -23,6 +23,7 @@ None or link to related data source using #number of github issue
   ```
 * Add the `data source` and `enhancement` labels. If the data source is numeric also add the `numeric` label.
 * Link the issue to the [Data Sources Project](https://github.com/covidgraph/documentation/projects/1).
+* Assign the issue to yourself and anyone else you know will be interested/working on the data source.
 * If needed, add if your loading script has a dependency on other data. If you are linking your newly added data to existing nodes, check the sourceguid properties on these nodes to determine the dependencies.
 ### 2. Follow the suggested naming conventions for the nodes and relationships you create.
 * See https://neo4j.com/docs/cypher-manual/current/syntax/naming/
