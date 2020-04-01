@@ -4,10 +4,8 @@ Feel free to use the CovidGraph Data Sources room in Matrix for any further ques
 ### 1. Check which data is already in the knowledge graph
 * Check the list of logged data sources in the [Data Sources Project](https://github.com/covidgraph/documentation/projects/1)
 * If it doesn't already exist, add your data source as a [new GitHub issue](https://github.com/covidgraph/documentation/issues/new)
-<details>
-  <summary>Please use the following format in the issue body:</summary>
-  
-  ```
+* Please use the following format in the issue body:
+```
 ### Data Source
 (url to data source)
 
@@ -23,8 +21,6 @@ Yes or No
 ### Dependencies
 None or link to related data source using #number of github issue
   ```
-</details>
-
 * Add the `data source` and `enhancement` labels. If the data source is numeric also add the `numeric` label.
 * Link the issue to the [Data Sources Project](https://github.com/covidgraph/documentation/projects/1).
 * If needed, add if your loading script has a dependency on other data. If you are linking your newly added data to existing nodes, check the sourceguid properties on these nodes to determine the dependencies.
