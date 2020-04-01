@@ -1,4 +1,4 @@
-As a researcher, I would like to...
+As a **researcher**, I would like to...
 * Get a list of gene symbols, ordered by number of publications and/or patents that mention it. Synonyms should be grouped together.
 * Get a list of all publications and/or patents that mention a selected gene symbol or one of its synonyms.
 * Select a gene symbol, and get a list of other genes that are often mentioned in the same/related publications (gene clustering).
@@ -15,7 +15,7 @@ As a researcher, I would like to...
 * Have a visual representation of the number of mentions of genes, virus types etc
 * Be able to access full text of publications or patents via a link
 
-As patent lawyer, I would like to know:
+As **patent lawyer**, I would like to know:
 * Get a list of publications that are cited in a patent
   * select the publication dates of the publications
 * Get the priority date for each patent
