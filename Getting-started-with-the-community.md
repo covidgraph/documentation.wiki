@@ -48,7 +48,7 @@ See [Preliminary ideas for use cases](https://github.com/covidgraph/documentatio
 * Christopher Hemberger @christopher.hemberger:matrix.org
 
 ### User Interface & Data Presentation
-See [Data Presentation] (https://github.com/covidgraph/documentation/wiki/Data-Presentation)
+See [Data Presentation](https://github.com/covidgraph/documentation/wiki/Data-Presentation)
 * Sebastian Müller (yWorks) @sebastian.mueller:matrix.org
 
 ### Covidgraph.org Website
