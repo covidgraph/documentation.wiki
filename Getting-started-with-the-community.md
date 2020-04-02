@@ -33,12 +33,12 @@ See [adding your own data to the graph](https://github.com/covidgraph/documentat
 
 ### Data Enrichment
 See [the wiki page on CovidGraph](https://github.com/covidgraph/documentation/wiki/CovidGraph)
-* Tim Bleimhel @tim.bleimehl:meet.dzd-ev.de 
+* Tim Bleimehl @tim.bleimehl:meet.dzd-ev.de 
 * Martin Preusse (Kaiser & Preusse) @mpreusse:matrix.org
 * Darko Križić (Prodyna) @dkrizic:matrix.org
 
 ### Database Administration
-* Tim Bleimhel @tim.bleimehl:meet.dzd-ev.de 
+* Tim Bleimehl @tim.bleimehl:meet.dzd-ev.de 
 * Martin Preusse (Kaiser & Preusse) @mpreusse:matrix.org
 * Darko Križić (Prodyna) @dkrizic:matrix.org
 
