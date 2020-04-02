@@ -28,7 +28,7 @@ https://www.snoyman.com/blog/2018/05/guide-to-matrix-riot
 # Where to find help
 ### New Datasources
 See [adding your own data to the graph](https://github.com/covidgraph/documentation/wiki/Adding-your-own-data-to-the-graph)
-* Tim Bleimhel @tim.bleimehl:meet.dzd-ev.de 
+* Tim Bleimehl @tim.bleimehl:meet.dzd-ev.de 
 * Darko Križić (Prodyna) @dkrizic:matrix.org
 
 ### Data Enrichment
