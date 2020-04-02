@@ -31,7 +31,7 @@ The project is broken down into the following four broad areas. The best place t
 |Use Cases| | [Preliminary ideas for use cases](https://github.com/covidgraph/documentation/wiki/Preliminary-Ideas-for-Use-Cases)| <ul><li>Juliane Zimmermann julizi:matrix.org</li><li>Christopher Hemberger @christopher.hemberger:matrix.org</li></ul> | 
 
 # Visualization
-* [GitHub Use Cases Project & Issue Tracker](https://github.com/covidgraph/documentation/projects/3)
+* [GitHub Visualization Project & Issue Tracker](https://github.com/covidgraph/documentation/projects/3)
 * [See a list of 'help wanted' Visualization issues](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+project%3Acovidgraph%2Fdocumentation%2F3+label%3A%22help+wanted%22)
 
 |  | Description | Guidance | Where to find help
