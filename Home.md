@@ -18,7 +18,7 @@ The project is broken down into the following four broad areas. The best place t
 
 |  | Description | Guidance | Where to find help
 | --- | --- | --- | --- |
-| List of Data Sources |   |[Adding your own data to the graph](https://github.com/covidgraph/documentation/wiki/Adding-your-own-data-to-the-graph) | <ul><li>Tim Bleimehl @tim.bleimehl:meet.dzd-ev.de </li><li>Darko Križić (Prodyna) @dkrizic:matrix.org/li></ul> |
+| List of Data Sources | This is a list of all suggested, in progress and existing data sources.  |[Adding your own data to the graph](https://github.com/covidgraph/documentation/wiki/Adding-your-own-data-to-the-graph) | <ul><li>Tim Bleimehl @tim.bleimehl:meet.dzd-ev.de </li><li>Darko Križić (Prodyna) @dkrizic:matrix.org/li></ul> |
 | Data Enrichment |   | [Connecting to CovidGraph](https://github.com/covidgraph/documentation/wiki/CovidGraph)| <ul><li>Tim Bleimehl @tim.bleimehl:meet.dzd-ev.de </li><li>Martin Preusse (Kaiser & Preusse) @mpreusse:matrix.org</li><li>Darko Križić (Prodyna) @dkrizic:matrix.org/li></ul>|
 | Database Administration |   | | <ul><li>Tim Bleimehl @tim.bleimehl:meet.dzd-ev.de </li><li>Martin Preusse (Kaiser & Preusse) @mpreusse:matrix.org</li><li>Darko Križić (Prodyna) @dkrizic:matrix.org/li></ul>||
 
@@ -38,5 +38,5 @@ The project is broken down into the following four broad areas. The best place t
 | --- | --- | --- | --- |
 |Visual Graph Explorer|A sample application that can be used as a template to browse the "covid-graph"| [covidgraph/visual-graph-explorer](https://github.com/covidgraph/visual-graph-explorer/)| <ul><li>Sebastian Müller (yWorks) @sebastian.mueller:matrix.org</li></ul>|
 |List of Applications | Coming Soon. A full list of applications that have been developed, or are in development that are using the power of CovidGraph. | | |
-|Data Presentation| Information about presenting data consistently including user interface and theming. | | <ul><li>Sebastian Müller (yWorks) @sebastian.mueller:matrix.org</li></ul>| 
+|Data Presentation| Information about presenting data consistently including user interface and theming. |[Data Presentation](https://github.com/covidgraph/documentation/wiki/Data-Presentation) | <ul><li>Sebastian Müller (yWorks) @sebastian.mueller:matrix.org</li></ul>| 
 
