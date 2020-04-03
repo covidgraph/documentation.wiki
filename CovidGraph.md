@@ -7,6 +7,13 @@ The database is hosted on covid.petesis.com with a public read only user.
 * user: **public**
 * password: **corona**
 
+## Neo4j User
+Note that the neo4j user account is restricted to members of the Data Sources room. This is to prevent any inadvertent or unannounced changes to the Graph. 
+
+## Bloom 
+Bloom is running at https://covid.petesis.com:7473/browser/bloom/ 
+(neo4j user needed, not for public user)
+
 ## Schema
 The schema describes the structure of the graph data. The linked schema diagram was created with yEd Live and can be viewed in an [interactive diagram editor provided by yWorks.](https://www.yworks.com/yed-live/?file=https://gist.githubusercontent.com/yGuy/27c2412bbf0724464c396fe2dc2a6851/raw/1bbd411619478ba1d500cea079de4d25ce947707/CovidGraphSchemaCleaned)
 
