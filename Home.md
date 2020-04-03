@@ -18,7 +18,7 @@ The project is broken down into the following four broad areas. The best place t
 
 |  | Description | Guidance | Where to find help
 | --- | --- | --- | --- |
-| List of Data Sources | This is a list of all suggested, in progress and existing data sources.  |[Adding your own data to the graph](https://github.com/covidgraph/documentation/wiki/Adding-your-own-data-to-the-graph) | <ul><li>Tim Bleimehl @tim.bleimehl:meet.dzd-ev.de </li><li>Darko Križić (Prodyna) @dkrizic:matrix.org/li></ul> |
+| [List of Data Sources](https://github.com/covidgraph/documentation/projects/1) | Data Sources are tracked as issues labelled as 'data sources'. Suggested data sources should be tagged as 'enhancements' and and statistical sources should be tagged as 'numeric'. |[Adding your own data to the graph](https://github.com/covidgraph/documentation/wiki/Adding-your-own-data-to-the-graph) | <ul><li>Tim Bleimehl @tim.bleimehl:meet.dzd-ev.de </li><li>Darko Križić (Prodyna) @dkrizic:matrix.org/li></ul> |
 | Data Enrichment |   | [Connecting to CovidGraph](https://github.com/covidgraph/documentation/wiki/CovidGraph)| <ul><li>Tim Bleimehl @tim.bleimehl:meet.dzd-ev.de </li><li>Martin Preusse (Kaiser & Preusse) @mpreusse:matrix.org</li><li>Darko Križić (Prodyna) @dkrizic:matrix.org/li></ul>|
 | Database Administration |   | | <ul><li>Tim Bleimehl @tim.bleimehl:meet.dzd-ev.de </li><li>Martin Preusse (Kaiser & Preusse) @mpreusse:matrix.org</li><li>Darko Križić (Prodyna) @dkrizic:matrix.org/li></ul>||
 
