@@ -1,5 +1,5 @@
 ### Nodes and Relationships
-See [Naming conventions](https://github.com/covidgraph/documentation/wiki/Adding-your-own-data-to-the-graph#2-follow-the-suggested-naming-conventions-for-the-nodes-and-relationships-you-create) for the suggested naming conventions for the nodes and relationships you create.
+* See [Naming conventions](https://github.com/covidgraph/documentation/wiki/Adding-your-own-data-to-the-graph#2-follow-the-suggested-naming-conventions-for-the-nodes-and-relationships-you-create) for the suggested naming conventions for the nodes and relationships you create.
 
 ### Look and Feel
 * See [Data Presentation](https://github.com/covidgraph/documentation/wiki/Data-Presentation) for information about theme conventions.
