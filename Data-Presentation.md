@@ -13,24 +13,3 @@ The theme licence Regular License allows for use "_by you or one client, in a si
 * [Vuejs](https://covidgraph.org/themeforest-IOvCgJBx-piaf-vuejs-admin-dashboard.zip)
 * [Angular](https://covidgraph.org/themeforest-vwGBTah8-vien-angular-admin-template.zip)
 * [React](https://covidgraph.org/themeforest-XJ1lQnTI-gogo-react-bootstrap-4-admin-dashboard.zip)
-
-### Logo Variants
-
-- PNG, blue
-![PNG, blue](https://covidgraph.org/img/logos/covid%E2%9D%8Bgraph-logo-blue.png)
-
-- PNG, white
-![PNG, white](https://covidgraph.org/img/logos/covid%E2%9D%8Bgraph-logo-light.png)
-
-- SVG, blue
-![SVG, blue](https://covidgraph.org/img/logos/covid%E2%9D%8Bgraph-logo-blue.svg)
-
-- SVG, white
-![SVG, white](https://covidgraph.org/img/logos/covid%E2%9D%8Bgraph-logo-white.svg)
-
-- SVG, square, blue
-![SVG, square, blue](https://covidgraph.org/img/logos/covid%E2%9D%8Bgraph-logo-square-blue.svg)
-
-- SVG, square, white
-![](https://covidgraph.org/img/logos/covid%E2%9D%8Bgraph-logo-square-white.svg)
-
