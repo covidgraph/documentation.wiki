@@ -61,9 +61,7 @@ See [Conventions](https://github.com/covidgraph/documentation/wiki/Conventions)
 
 # Organization
 
-We have a Trello board to organize our work. 
-
-You can join the Trello board with this invite link: https://trello.com/invite/b/fCkqIs7C/d88a45b889b282c87b5ace8fc79b8321/covidgraph
+We organize work packages and issues at https://github.com/covidgraph/documentation/issues
 
 
 # Website 
