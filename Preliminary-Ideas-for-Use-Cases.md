@@ -1,6 +1,7 @@
 Note - See the [Use Cases Project](https://github.com/covidgraph/documentation/projects/4) for an overview of use cases and activities.
 
 Also tracked in GitHub - https://github.com/covidgraph/documentation/issues/35
+
 As a **researcher**, I would like to...
 * Get a list of gene symbols, ordered by number of publications and/or patents that mention it. Synonyms should be grouped together.
 * Get a list of all publications and/or patents that mention a selected gene symbol or one of its synonyms.
@@ -19,6 +20,7 @@ As a **researcher**, I would like to...
 * Be able to access full text of publications or patents via a link
 
 Also tracked in GitHub - https://github.com/covidgraph/documentation/issues/37
+
 As **patent lawyer**, I would like to know:
 * Get a list of publications that are cited in a patent
   * select the publication dates of the publications
