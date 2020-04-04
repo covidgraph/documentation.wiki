@@ -8,7 +8,7 @@ The project is broken down into the following four broad areas. The best place t
 |  | Description | Guidance | Where to find help
 | --- | --- | --- | --- |
 | Community | The CovidGraph community is  diverse team of scientists, developers and data people from academia and industry. Communication is facilitated through Riot and Matrix. | [Getting started with the community](https://github.com/covidgraph/documentation/wiki/Getting-started-with-the-community)| <ul><li>Martin Preusse (Kaiser & Preusse) @mpreusse:matrix.org</li></ul>| 
-| CovidGraph.org Website  |  | | <ul><li>Axel Morgner (Structr) @amorgner:matrix.org</li></ul> | 
+| CovidGraph.org Website  | The public website https://covidgraph.org is a custom website based on a bootstrap template, running on/built with Structr. | [covidgraph/covidgraph_org](https://github.com/covidgraph/covidgraph_org)| <ul><li>Axel Morgner (Structr) @amorgner:matrix.org</li></ul> | 
 | Documentation |  | | <ul><li>Jamie Munro @jiros:matrix.org</li><li>Mark Collins @hlmxteam:matrix.org</li></ul> | 
 |  Contributors | Coming soon. A list of contributors and available skillsets. | | | 
 
