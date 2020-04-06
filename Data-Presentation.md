@@ -13,3 +13,9 @@ The theme licence Regular License allows for use "_by you or one client, in a si
 * [Vuejs](https://covidgraph.org/themeforest-IOvCgJBx-piaf-vuejs-admin-dashboard.zip)
 * [Angular](https://covidgraph.org/themeforest-vwGBTah8-vien-angular-admin-template.zip)
 * [React](https://covidgraph.org/themeforest-XJ1lQnTI-gogo-react-bootstrap-4-admin-dashboard.zip)
+
+# Logos
+<img src="https://github.com/covidgraph/covidgraph_org/blob/master/covidgraph-structr-app/files/img/logos/covid%E2%9D%8Bgraph-logo-square-blue.svg" alt="drawing" width="200"/>
+
+The CovidGraph Logo and variants are available as .png and .svg filesfrom the CovidGraph_org repository:
+* [covidgraph_org/tree/master/covidgraph-structr-app/files/img/logos](https://github.com/covidgraph/covidgraph_org/tree/master/covidgraph-structr-app/files/img/logos)
