@@ -12,4 +12,5 @@
 ### [Use Cases](https://github.com/covidgraph/documentation/projects/4)
 * [Use Cases](https://github.com/covidgraph/documentation/wiki/Preliminary-Ideas-for-Use-Cases)
 ### [Visualization](https://github.com/covidgraph/documentation/projects/3)
+* [VGE - Issues](https://github.com/covidgraph/visual-graph-explorer/issues)
 * [Data Presentation](https://github.com/covidgraph/documentation/wiki/Data-Presentation)
