@@ -47,7 +47,7 @@ The project is broken down into the following four broad areas. The best place t
 
 |  | Description | Guidance 
 | --- | --- | --- | 
-|Visual Graph Explorer|A sample application that can be used as a template to browse the "covid-graph"| [covidgraph/visual-graph-explorer](https://github.com/covidgraph/visual-graph-explorer/)| 
+|[Visual Graph Explorer](https://live.yworks.com/covidgraph)|A sample application that can be used as a template to browse the "covid-graph"| [covidgraph/visual-graph-explorer](https://github.com/covidgraph/visual-graph-explorer/)| 
 |Graphileon Dashboards (work in progress)|A couple of dashboards: <br/>Papers <br/> Patents <br/> Charts per country |https://covidgraph.graphileon.com user:public pw:corona|
 |Data Presentation| Information about presenting data consistently including user interface and theming. |[Data Presentation](https://github.com/covidgraph/documentation/wiki/Data-Presentation) | 
 
