@@ -13,5 +13,5 @@
 * [Use Cases](https://github.com/covidgraph/documentation/wiki/Preliminary-Ideas-for-Use-Cases)
 ### [Visualization](https://github.com/covidgraph/documentation/projects/3)
 * [Visual Graph Explorer](https://live.yworks.com/covidgraph)
-* [Graphileon Dashboard](https://covidgraph.graphileon.com/#!/dashboard)
+* [Graphileon Dashboard](https://covidgraph.graphileon.com/)
 * [Data Presentation](https://github.com/covidgraph/documentation/wiki/Data-Presentation)
