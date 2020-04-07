@@ -41,14 +41,14 @@ The project is broken down into the following four broad areas. The best place t
 |Use Case Queries||[Helpful Queries](https://github.com/covidgraph/documentation/blob/master/helpfull-queries.md)|
 
 # Visualization
-* [GitHub Visualization Project & Issue Tracker](https://github.com/covidgraph/documentation/projects/3)
-* [See a list of 'help wanted' Visualization issues](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+project%3Acovidgraph%2Fdocumentation%2F3+label%3A%22help+wanted%22)
+* [Visual Graph Explorer Issue Tracker](https://github.com/covidgraph/visual-graph-explorer/issues)
+* [See a list of 'help wanted' Visual Graph Explore issues](https://github.com/covidgraph/visual-graph-explorer/labels/help%20wanted)
 * Sebastian Müller (yWorks) @sebastian.mueller:matrix.org
 
 |  | Description | Guidance 
 | --- | --- | --- | 
 |Visual Graph Explorer|A sample application that can be used as a template to browse the "covid-graph"| [covidgraph/visual-graph-explorer](https://github.com/covidgraph/visual-graph-explorer/)| 
-|List of Applications | Coming Soon. A full list of applications that have been developed, or are in development that are using the power of CovidGraph. | | |
-|Data Presentation| Information about presenting data consistently including user interface and theming. |[Data Presentation](https://github.com/covidgraph/documentation/wiki/Data-Presentation) | 
 |Graphileon Dashboards (work in progress)|A couple of dashboards: <br/>Papers <br/> Patents <br/> Charts per country |https://covidgraph.graphileon.com user:public pw:corona|
+|Data Presentation| Information about presenting data consistently including user interface and theming. |[Data Presentation](https://github.com/covidgraph/documentation/wiki/Data-Presentation) | 
+
 
