@@ -26,7 +26,7 @@ The project is broken down into the following four broad areas. The best place t
 |  | Description | Guidance 
 | --- | --- | --- | 
 | [List of Data Sources](https://github.com/covidgraph/documentation/projects/1) | Data Sources are tracked as issues labelled as 'data sources'. Suggested data sources should be tagged as 'enhancements' and and statistical sources should be tagged as 'numeric'. |[Adding your own data to the graph](https://github.com/covidgraph/documentation/wiki/Adding-your-own-data-to-the-graph) |
-| Data Enrichment |   | [Connecting to CovidGraph](https://github.com/covidgraph/documentation/wiki/CovidGraph)| 
+| Data Enrichment |   | [Connecting to CovidGraph](https://github.com/covidgraph/documentation/wiki/CovidGraph)<br>[Helpful Queries](https://github.com/covidgraph/documentation/blob/master/helpfull-queries.md)| 
 | Database Administration |   | | 
 
 # Use Cases
@@ -42,7 +42,7 @@ The project is broken down into the following four broad areas. The best place t
 
 # Visualization
 * [Visual Graph Explorer Issue Tracker](https://github.com/covidgraph/visual-graph-explorer/issues)
-* [See a list of 'help wanted' Visual Graph Explore issues](https://github.com/covidgraph/visual-graph-explorer/labels/help%20wanted)
+* [See a list of 'help wanted' Visual Graph Explorer issues](https://github.com/covidgraph/visual-graph-explorer/labels/help%20wanted)
 * Sebastian Müller (yWorks) @sebastian.mueller:matrix.org
 
 |  | Description | Guidance 
