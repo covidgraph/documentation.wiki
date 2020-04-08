@@ -17,7 +17,7 @@ The main [CovidGraph project uses a project level issue tracker](https://github.
 ## Labels
 Alongside the standard GitHub issue labels there are a few CovidGraph specific labels:
 ### 'data source'
-Used to tag an issue as a data source. This allows us to use the issue tracker as a list of potential, in progress and already loaded data sources. The Data Sources project board has a column dedicated to Suggested Data Sources. See [adding your own data to the graph]() for more information on logging a new, suggested data source.
+Used to tag an issue as a data source. This allows us to use the issue tracker as a list of potential, in progress and already loaded data sources. The Data Sources project board has a column dedicated to Suggested Data Sources. See [adding your own data to the graph](https://github.com/covidgraph/documentation/wiki/Adding-your-own-data-to-the-graph) for more information on logging a new, suggested data source.
 ### 'use case'
 Used to tag an issue as a use case. At the moment we work on the basis of having a master issue which details the use case for a given user and any related activities should be logged as separate issues and simply related back to the master using the syntax `#issue number' which autocompletes as you type. This allows us to get an overview of what is happening in relation to each use case. The Use Cases project board has a column dedicated to use cases so it is easy to see a list of existing use cases.
 
