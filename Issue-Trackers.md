@@ -1,7 +1,7 @@
 # Overview
 The CovidGraph project has several repositories, issue trackers and project boards. This page is to help you find the best place to ask questions or share information with others in the project. 
 
-CovidGraph has several active communication channels in Riot/Matrix which are good places to ask questions and find answers. As a general rule of thumb we try to ensure that we capture any useful information in ways that make it easier to find again in future. Please consider if your question may best be raised as an issue or if your observation may best be added to wiki page and signposted from the Matrix/Riot channels. **Ultimately there is no wrong way to do things and we actively encourage engagement however you feel comfortable.**
+CovidGraph has several active communication channels in Riot/Matrix which are good places to ask questions and find answers. As a general rule of thumb we try to ensure that we capture any useful information in ways that make it easier to find again in future. Please consider if your question may better be raised as an issue or if your observation may better be added to a wiki page and signposted from the Matrix/Riot channels. **Ultimately there is no wrong way to do things and we actively encourage engagement however you feel comfortable.**
 
 The main [CovidGraph project uses a single issue tracker](https://github.com/covidgraph/documentation/issues) which lives in the 'covidgraph/documentation' repository. In addition there are several project boards in the same repo which help to focus these issues into 
 * [Communication Project Board](https://github.com/covidgraph/documentation/projects/2)
