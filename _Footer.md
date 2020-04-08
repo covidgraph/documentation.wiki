@@ -9,8 +9,3 @@
 [Structr](https://structr.com/) | 
 [Uni Freiburg](https://www.uni-freiburg.de/?set_language=en) | 
 [yWorks](https://www.yworks.com/) | 
-Multiline Test |
-Multiline test Test |
-Multiline Ttestest |
-Multiline Test |
-Multiline Test |
