@@ -1,5 +1,5 @@
 * [Home](https://github.com/covidgraph/documentation/wiki)
-* [Issue Tracker](https://github.com/covidgraph/documentation/issues)
+* [Issue Trackers](https://github.com/covidgraph/documentation/wiki/Issue-Trackers)
 * [CovidGraph.org](https://covidgraph.org)
 ***
 ### [Communication](https://github.com/covidgraph/documentation/projects/2)
