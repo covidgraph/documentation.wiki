@@ -25,44 +25,18 @@ We have a main room with everyone and a couple of sub groups for specific topics
 ### Matrix and Riot Guide
 https://www.snoyman.com/blog/2018/05/guide-to-matrix-riot
 
-# Where to find help
-### New Datasources
-See [adding your own data to the graph](https://github.com/covidgraph/documentation/wiki/Adding-your-own-data-to-the-graph)
-* Tim Bleimehl @tim.bleimehl:meet.dzd-ev.de 
-* Darko Križić (Prodyna) @dkrizic:matrix.org
-
-### Data Enrichment
-See [the wiki page on CovidGraph](https://github.com/covidgraph/documentation/wiki/CovidGraph)
-* Tim Bleimehl @tim.bleimehl:meet.dzd-ev.de 
-* Martin Preusse (Kaiser & Preusse) @mpreusse:matrix.org
-* Darko Križić (Prodyna) @dkrizic:matrix.org
-
-### Database Administration
-* Tim Bleimehl @tim.bleimehl:meet.dzd-ev.de 
-* Martin Preusse (Kaiser & Preusse) @mpreusse:matrix.org
-* Darko Križić (Prodyna) @dkrizic:matrix.org
-
-### Use Cases
-See [Preliminary ideas for use cases](https://github.com/covidgraph/documentation/wiki/Preliminary-Ideas-for-Use-Cases)
-* Juliane Zimmermann julizi:matrix.org
-* Christopher Hemberger @christopher.hemberger:matrix.org
-
-### User Interface & Data Presentation
-See [Data Presentation](https://github.com/covidgraph/documentation/wiki/Data-Presentation)
-* Sebastian Müller (yWorks) @sebastian.mueller:matrix.org
-
-### Covidgraph.org Website
-* Axel Morgner (Structr) @amorgner:matrix.org
-
-### Documentation 
-See [Conventions](https://github.com/covidgraph/documentation/wiki/Conventions)
-* Jamie Munro @jiros:matrix.org
-* Mark Collins @hlmxteam:matrix.org
+# Help Wanted
+* [All Help Wanted](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22) _*excludes Visual Data Explorer - see below_
+* [Communication Help Wanted](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+project%3Acovidgraph%2Fdocumentation%2F2+label%3A%22help+wanted%22)
+* [Data Sources Help Wanted](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22+project%3Acovidgraph%2Fdocumentation%2F1)
+* [Use Cases Help Wanted](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22+project%3Acovidgraph%2Fdocumentation%2F4)
+* [Visual Data Explorer Help Wanted](https://github.com/covidgraph/visual-graph-explorer/labels/help%20wanted)
 
 # Organization
 
 We organize work packages and issues at https://github.com/covidgraph/documentation/issues
 
+See [Issue Trackers](https://github.com/covidgraph/documentation/wiki/Issue-Trackers) for more information on how and where to log issues or ask for help.
 
 # Website 
 
