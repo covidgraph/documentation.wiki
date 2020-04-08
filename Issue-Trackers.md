@@ -3,7 +3,7 @@ The CovidGraph project has several repositories, issue trackers and project boar
 
 CovidGraph has several active communication channels in Riot/Matrix which are good places to ask questions and find answers. As a general rule of thumb we try to ensure that we capture any useful information in ways that make it easier to find again in future. Please consider if your question may better be raised as an issue or if your observation may better be added to a wiki page and signposted from the Matrix/Riot channels. **Ultimately there is no wrong way to do things and we actively encourage engagement however you feel comfortable.**
 
-The main [CovidGraph project uses a single issue tracker](https://github.com/covidgraph/documentation/issues) which lives in the 'covidgraph/documentation' repository. In addition there are several project boards in the same repo which help to focus these issues into 
+The main [CovidGraph project uses a project level issue tracker](https://github.com/covidgraph/documentation/issues) which lives in the 'covidgraph/documentation' repository. In addition there are several project boards in the same repo which help to focus these issues into 
 * [Communication Project Board](https://github.com/covidgraph/documentation/projects/2)
 * [Data Sources Project Board (also serves as a list of data sources)](https://github.com/covidgraph/documentation/projects/1)
 * [Use Cases Project Board (also serves as a list of use cases)](https://github.com/covidgraph/documentation/projects/4)
