@@ -1,5 +1,5 @@
 [DZD](https://www.dzd-ev.de/en/) | 
-[GraphAware](https://graphaware.com/)| 
+[GraphAware](https://graphaware.com/) | 
 [Graphileon](https://graphileon.com/) | 
 [K&P](https://kaiser-preusse.com/) | 
 [Linkurious](https://linkurio.us/) | 
