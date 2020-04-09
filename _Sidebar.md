@@ -17,4 +17,4 @@
 * [Graphileon Dashboard](https://covidgraph.graphileon.com/#!/dashboard/home)
 * [Data Presentation](https://github.com/covidgraph/documentation/wiki/Data-Presentation)
 ### Infrastructure
-* [Dev/Test server] (https://github.com/covidgraph/documentation/wiki/Dev-Test-server)
+* [Dev/Test server](https://github.com/covidgraph/documentation/wiki/Dev-Test-server)
