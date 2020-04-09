@@ -1,5 +1,5 @@
 ### Data Loading Template
-* See [covidgraph/template](https://github.com/covidgraph/data_template) which serves as a template for developers writing scripts to load data into covidgraph.
+* See [covidgraph/data_template](https://github.com/covidgraph/data_template) which serves as a template for developers writing scripts to load data into covidgraph.
 
 ### Nodes and Relationships
 * See [Naming conventions](https://github.com/covidgraph/documentation/wiki/Adding-your-own-data-to-the-graph#2-follow-the-suggested-naming-conventions-for-the-nodes-and-relationships-you-create) for the suggested naming conventions for the nodes and relationships you create.
