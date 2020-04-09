@@ -1,7 +1,6 @@
 # Development Server
 Neo4j have kindly provided hosting for a development server. See [Dev Test Server](https://github.com/covidgraph/documentation/wiki/Dev-Test-server) for more details.
 # Production Server
-## Connection Details
 The database is hosted on covid.petesis.com with a public read only user.
 
 * Neo4j browser: **https://covid.petesis.com:7473**
