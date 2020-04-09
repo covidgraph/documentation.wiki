@@ -1,0 +1,13 @@
+We have our own server for development and testing. The server is managed by @motey and @sarmbruster. Thankfully Neo4j sponsors this machine.
+
+## server specs
+
+* Service provider: https://www.first-root.de
+* Specs:
+** OpenVZ based on Kernel 2.6.27
+** Debian 9
+** 10 cpu cores
+** 32 GB RAM
+** 600 GB Disk
+
+## Installed packages
