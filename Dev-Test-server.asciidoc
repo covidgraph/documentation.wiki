@@ -9,5 +9,25 @@ We have our own server for development and testing. The server is managed by @mo
 ** 10 cpu cores
 ** 32 GB RAM
 ** 600 GB Disk
+** 10 TB traffic / month included
+* IP address: 91.228.53.183
+* Hostname: tbd
 
-## Installed packages
+## services
+
+* ssh
+
+## additionally installed packages
+
+denyhosts
+etckeeper
+java11
+neo4j-3.5.16
+
+## installation protocol
+
+[source,bash]
+----
+# apt update; apt upgrade; apt install man etckeeper sudo
+
+----
