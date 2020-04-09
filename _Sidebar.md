@@ -8,7 +8,7 @@
 ### [Data Sources](https://github.com/covidgraph/documentation/projects/1)
 * [Adding Data Sources](https://github.com/covidgraph/documentation/wiki/Adding-your-own-data-to-the-graph)
 * [Data Template](https://github.com/covidgraph/data_template)
-* [CovidGraph](https://github.com/covidgraph/documentation/wiki/CovidGraph)
+* [Database Details](https://github.com/covidgraph/documentation/wiki/Database-details)
 * [Helpful Queries](https://github.com/covidgraph/documentation/blob/master/helpfull-queries.md)
 ### [Use Cases](https://github.com/covidgraph/documentation/projects/4)
 * [Use Cases](https://github.com/covidgraph/documentation/wiki/Preliminary-Ideas-for-Use-Cases)
