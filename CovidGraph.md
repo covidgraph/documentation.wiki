@@ -1,4 +1,6 @@
-# CovidGraph
+# Development Server
+Neo4j have kindly provided hosting for a development server. See [Dev Test Server](https://github.com/covidgraph/documentation/wiki/Dev-Test-server) for more details.
+# CovidGraph Production Server
 ## Connection Details
 The database is hosted on covid.petesis.com with a public read only user.
 
