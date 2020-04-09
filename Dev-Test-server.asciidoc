@@ -4,32 +4,29 @@ We have our own server for development and testing. The server is managed by @mo
 
 * Service provider: https://www.first-root.de
 * Specs:
-** OpenVZ based on Kernel 2.6.27
-** Debian 9
-** 10 cpu cores
-** 32 GB RAM
-** 600 GB Disk
+** KVM 
+** Debian 10
+** 6 cpu cores
+** 16 GB RAM
+** 500 GB Disk
 ** 10 TB traffic / month included
-* IP address: 91.228.53.183
-* Hostname: tbd
+* IP address: 91.228.52.64
+* Hostname: dev.covidgraph.org
 
 ## services
 
 * ssh (password auth disabled)
-
-## additionally installed packages
-
-etckeeper
-denyhosts
-java11
-neo4j-3.5.16
+* Docker
 
 ## installation protocol
 
 [source,bash]
 ----
-# apt update; apt upgrade; apt install man etckeeper sudo
-# adduser [stefan|tim]
-# usermod -aG sudo [stefan|tim]
-# vi /etc/ssh/sshd_config # set `PasswordAuthentication no`
+# first: upgrade to debian buster following docs
+
+apt update; apt upgrade; apt install man etckeeper sudo
+adduser [stefan|tim]
+usermod -aG sudo [stefan|tim]
+vi /etc/ssh/sshd_config # set `PasswordAuthentication no`
+# following https://docs.docker.com/engine/install/debian/ for docker
 ----
