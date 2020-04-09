@@ -25,16 +25,19 @@ None or link to related data source using #number of github issue
 * Link the issue to the [Data Sources Project](https://github.com/covidgraph/documentation/projects/1).
 * Assign the issue to yourself and anyone else you know will be interested/working on the data source.
 * If needed, add if your loading script has a dependency on other data. If you are linking your newly added data to existing nodes, check the sourceguid properties on these nodes to determine the dependencies.
-### 2. Follow the suggested naming conventions for the nodes and relationships you create.
+
+### 2. Follow the guidance in the [Data Loading Template](https://github.com/covidgraph/data_template)
+
+### 3. Follow the suggested naming conventions for the nodes and relationships you create.
 * See https://neo4j.com/docs/cypher-manual/current/syntax/naming/
 * Node labels in camel case with an uppercase first letter (GeneSymbol)
 * Relationships in all caps with underscores (HAS_BODY)
 * properties in camel case (numberOfInfections)
-### 3. Ensure data traceability
+### 4. Ensure data traceability
 * Make sure that each node/relationship you import has these two properties:
 * Add a unique sourceguid property to the nodes/relationships you create, so we can trace back where data comes from.
 * If possible, add a sourceroutine property that refers to the script/query that imported the data.
-### 4. Think about data modeling
+### 5. Think about data modeling
 * Check the existing model for the graph.
 * Re-use existing node labels and relationship types if possible. If not possible, document the usecase for your node label and relationship.
 * Create indexes/constraints if necessary. This will make the data faster to search, and also ensure quality (e.g. a given property must exist)
