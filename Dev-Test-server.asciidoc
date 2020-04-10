@@ -25,9 +25,11 @@ We have our own server for development and testing. The server is managed by @mo
 ----
 # first: upgrade to debian buster following docs
 
-apt update; apt upgrade; apt install man etckeeper sudo
+apt update; apt upgrade; apt install man etckeeper sudo ufw fail2ban
 adduser [stefan|tim]
 usermod -aG sudo [stefan|tim]
 vi /etc/ssh/sshd_config # set `PasswordAuthentication no`
 # following https://docs.docker.com/engine/install/debian/ for docker
+ufw allow ssh
+ufw enable
 ----
