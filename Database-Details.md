@@ -8,6 +8,11 @@ The database is hosted on covid.petesis.com with a public read only user.
 * user: **public**
 * password: **corona**
 
+## Desktop Client
+Note that the desktop uses the 4.0 javascript client while the database is 3.5.x. As a result please use [version 1.2.6 or later](https://neo4j.com/download-center/#desktop) and **use the Bolt connection specified above** Otherwise the driver uses 4.0's autodiscovery to determine if it's a cluster or single instance. Using bolt:// enforces single instance mode.
+
+When prompted for the password select 'Encrypted Connection'.
+
 ## Neo4j User
 Note that the neo4j user account is restricted to members of the Data Sources room. This is to prevent any inadvertent or unannounced changes to the Graph. 
 
