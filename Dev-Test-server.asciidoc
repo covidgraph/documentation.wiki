@@ -17,6 +17,7 @@ We have our own server for development and testing. The server is managed by @mo
 
 * ssh (password auth disabled)
 * Docker
+* ufw: for now only inbound connections to port 22 (ssh) are allowed
 
 ## installation protocol
 
