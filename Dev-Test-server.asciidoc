@@ -1,4 +1,6 @@
-We have our own server for development and testing. The server is managed by @motey and @sarmbruster. Thankfully Neo4j sponsors this machine.
+We have our own server for development and testing. The server is managed by @motey and @sarmbruster. Please contact either of them if you need an account on the Dev server.
+
+Many thanks to [Neo4j](https://neo4j.com/) for sponsoring this machine.
 
 ## server specs
 
