@@ -2,7 +2,16 @@
 
 # Articles about CovidGraph
 
+## English
+
 https://www.computerweekly.com/news/252481355/German-diabetes-institute-uses-graph-database-to-connect-coronavirus-research
+
+https://www.zdnet.com/article/graph-analytics-and-knowledge-graphs-facilitate-scientific-research-for-covid-19/
+
+## German
+
+https://www.bigdata-insider.de/neo4j-unterstuetzt-kampf-gegen-covid-19-a-921664/
+
 
 # Interviews/Podcasts
 
