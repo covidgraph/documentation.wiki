@@ -1,5 +1,5 @@
 Welcome to the documentation wiki for the [[CovidGraph Project|https://covidgraph.org]]! 
-The project is broken down into the following four broad areas. The best place to start is the [Getting started with the community](https://github.com/covidgraph/documentation/wiki/Getting-started-with-the-community) wiki page but you can find more detail and guidance below. If you would like to see how you can help you can reach out to any of the contacts listed below or you can check the [issue tracker for issues tagged with the 'help wanted' label.](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22). 
+The project is broken down into the following broad areas. The best place to start is the [Getting started with the community](https://github.com/covidgraph/documentation/wiki/Getting-started-with-the-community) wiki page but you can find more detail and guidance below. If you would like to see how you can help you can reach out to any of the contacts listed below or you can check the [issue tracker for issues tagged with the 'help wanted' label.](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22). 
 
 # Communication
 * [GitHub Communication Project & Issue Tracker](https://github.com/covidgraph/documentation/projects/2)
@@ -17,7 +17,7 @@ The project is broken down into the following four broad areas. The best place t
 |  Contributors | Coming soon. A list of contributors and available skillsets. | |  
 
 # Data Sources
-* [GitHub Data Sources Project & Issue Tracker](https://github.com/covidgraph/documentation/projects/1)
+* [GitHub Data Sources Project Board](https://github.com/covidgraph/documentation/projects/1)
 * [See a list of 'help wanted' Data Sources issues](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22+project%3Acovidgraph%2Fdocumentation%2F1)
 * Tim Bleimehl @tim.bleimehl:meet.dzd-ev.de
 * Martin Preusse (Kaiser & Preusse) @mpreusse:matrix.org
@@ -29,8 +29,17 @@ The project is broken down into the following four broad areas. The best place t
 | Data Enrichment |   | [Connecting to CovidGraph](https://github.com/covidgraph/documentation/wiki/Database-details)<br>[Helpful Queries](https://github.com/covidgraph/documentation/blob/master/helpfull-queries.md)| 
 | Database Administration |   | | 
 
+# Data Analysis
+* [GitHub Data Analysis Project Board](https://github.com/covidgraph/documentation/projects/5)
+* [See a list of 'help wanted' Data Analysis issues](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+project%3Acovidgraph%2Fdocumentation%2F5+label%3A%22help+wanted%22)
+* Martin Preusse (Kaiser & Preusse) @mpreusse:matrix.org
+
+|  | Description | Guidance 
+| --- | --- | --- | 
+| | | | | 
+
 # Use Cases
-* [GitHub Use Cases Project & Issue Tracker](https://github.com/covidgraph/documentation/projects/4)
+* [GitHub Use Cases Project Board](https://github.com/covidgraph/documentation/projects/4)
 * [See a list of 'help wanted' Use Case issues](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22+project%3Acovidgraph%2Fdocumentation%2F4)
 * Juliane Zimmermann julizi:matrix.org
 * Christopher Hemberger @christopher.hemberger:matrix.org
