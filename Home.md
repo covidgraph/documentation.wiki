@@ -31,7 +31,7 @@ The project is broken down into the following broad areas. The best place to sta
 
 # Data Analysis
 * [GitHub Data Analysis Project Board](https://github.com/covidgraph/documentation/projects/5)
-* [See a list of 'help wanted' Data Analysis issues](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+project%3Acovidgraph%2Fdocumentation%2F5+label%3A%22help+wanted%22)
+* [See a list of 'help wanted' Data Analysis issues](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22+project%3Acovidgraph%2Fdocumentation%2F5)
 * Martin Preusse (Kaiser & Preusse) @mpreusse:matrix.org
 
 |  | Description | Guidance 
