@@ -32,6 +32,7 @@ https://www.snoyman.com/blog/2018/05/guide-to-matrix-riot
 * [All Help Wanted](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22) _*excludes Visual Data Explorer - see below_
 * [Communication Help Wanted](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+project%3Acovidgraph%2Fdocumentation%2F2+label%3A%22help+wanted%22)
 * [Data Sources Help Wanted](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22+project%3Acovidgraph%2Fdocumentation%2F1)
+* [Data Analysis Help Wanted](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22+project%3Acovidgraph%2Fdocumentation%2F5)
 * [Use Cases Help Wanted](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22+project%3Acovidgraph%2Fdocumentation%2F4)
 * [Visual Data Explorer Help Wanted](https://github.com/covidgraph/visual-graph-explorer/labels/help%20wanted)
 
