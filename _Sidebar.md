@@ -10,6 +10,8 @@
 * [Data Template](https://github.com/covidgraph/data_template)
 * [Database Details](https://github.com/covidgraph/documentation/wiki/Database-details)
 * [Helpful Queries](https://github.com/covidgraph/documentation/blob/master/helpfull-queries.md)
+### [Data Analysis](https://github.com/covidgraph/documentation/projects/5)
+* Coming Soon
 ### [Use Cases](https://github.com/covidgraph/documentation/projects/4)
 * [Use Cases](https://github.com/covidgraph/documentation/wiki/Preliminary-Ideas-for-Use-Cases)
 ### [Visualization](https://github.com/covidgraph/documentation/projects/3)
