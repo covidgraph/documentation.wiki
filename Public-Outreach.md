@@ -12,6 +12,8 @@ https://www.zdnet.com/article/graph-analytics-and-knowledge-graphs-facilitate-sc
 
 https://www.bigdata-insider.de/neo4j-unterstuetzt-kampf-gegen-covid-19-a-921664/
 
+https://www.aerzteblatt.de/nachrichten/111942/Coronakrise-Hilfreiche-Tools-fuer-den-medizinischen-Alltag
+
 
 # Interviews/Podcasts
 
