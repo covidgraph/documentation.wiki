@@ -6,6 +6,7 @@ CovidGraph has several active communication channels in Riot/Matrix which are go
 The main [CovidGraph project uses a project level issue tracker](https://github.com/covidgraph/documentation/issues) which lives in the 'covidgraph/documentation' repository. In addition there are several project boards in the same repo which help to focus these issues into 
 * [Communication Project Board](https://github.com/covidgraph/documentation/projects/2)
 * [Data Sources Project Board (also serves as a list of data sources)](https://github.com/covidgraph/documentation/projects/1)
+* [Data Analysis Project Board](https://github.com/covidgraph/documentation/projects/5)
 * [Use Cases Project Board (also serves as a list of use cases)](https://github.com/covidgraph/documentation/projects/4)
 * [Visualization (project level issues)](https://github.com/covidgraph/documentation/projects/3)
 ## Logging an Issue
