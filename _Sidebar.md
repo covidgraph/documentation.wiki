@@ -20,3 +20,4 @@
 * [Data Presentation](https://github.com/covidgraph/documentation/wiki/Data-Presentation)
 ### Infrastructure
 * [Dev/Test server](https://github.com/covidgraph/documentation/wiki/Dev-Test-server)
+* [Production server](https://github.com/covidgraph/documentation/wiki/Database-details#production-server)
