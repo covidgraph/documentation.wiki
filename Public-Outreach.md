@@ -14,6 +14,9 @@ https://www.forbes.com/sites/adrianbridgwater/2020/04/17/data-is-in-a-relationsh
 
 https://www.bigdata-insider.de/neo4j-unterstuetzt-kampf-gegen-covid-19-a-921664/
 
+# Videos
+https://www.youtube.com/watch?v=BHa015s-59s
+
 https://www.aerzteblatt.de/nachrichten/111942/Coronakrise-Hilfreiche-Tools-fuer-den-medizinischen-Alltag
 
 
