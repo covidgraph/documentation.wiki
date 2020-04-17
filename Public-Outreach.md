@@ -8,6 +8,8 @@ https://www.computerweekly.com/news/252481355/German-diabetes-institute-uses-gra
 
 https://www.zdnet.com/article/graph-analytics-and-knowledge-graphs-facilitate-scientific-research-for-covid-19/
 
+https://www.forbes.com/sites/adrianbridgwater/2020/04/17/data-is-in-a-relationship-its-complicated/#459113a267e7
+
 ## German
 
 https://www.bigdata-insider.de/neo4j-unterstuetzt-kampf-gegen-covid-19-a-921664/
