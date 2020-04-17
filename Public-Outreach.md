@@ -4,17 +4,21 @@
 
 ## English
 
-https://www.computerweekly.com/news/252481355/German-diabetes-institute-uses-graph-database-to-connect-coronavirus-research
+https://www.forbes.com/sites/adrianbridgwater/2020/04/17/data-is-in-a-relationship-its-complicated/#459113a267e7
 
 https://www.zdnet.com/article/graph-analytics-and-knowledge-graphs-facilitate-scientific-research-for-covid-19/
 
-https://www.forbes.com/sites/adrianbridgwater/2020/04/17/data-is-in-a-relationship-its-complicated/#459113a267e7
+https://www.computerweekly.com/news/252481355/German-diabetes-institute-uses-graph-database-to-connect-coronavirus-research
+
+https://searchdatamanagement.techtarget.com/news/252481455/How-graph-data-science-is-helping-the-fight-against-COVID-19
 
 ## German
 
 https://www.bigdata-insider.de/neo4j-unterstuetzt-kampf-gegen-covid-19-a-921664/
 
 https://www.aerzteblatt.de/nachrichten/111942/Coronakrise-Hilfreiche-Tools-fuer-den-medizinischen-Alltag
+
+https://www.bigdata-insider.de/graphdatenbanken-helfen-bei-der-biomedizinischen-forschung-a-777926/
 
 
 # Interviews/Podcasts
