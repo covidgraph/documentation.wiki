@@ -1,10 +1,11 @@
 **Proposed Documentation & Issue Tracking Structure**
-## Overview
+# Overview
 * [Large PNG](https://github.com/covidgraph/documentation/blob/master/Documentation%20and%20Issues.png)
 * [Graph File](https://github.com/covidgraph/documentation/blob/master/Documentation%20and%20Issues.graphml)
 
 ![Proposed Documentation and Issue Tracking Structure](https://github.com/covidgraph/documentation/blob/master/Documentation%20and%20Issues.png)
 
+# Audiences
 ## General Public
 * Main source of information is CovidGraph.org
 * Selected users responsible for updating content
@@ -22,7 +23,7 @@
 * Pro-actively route conversations from Riot/Matrix to issues, README files or wiki pages.
 
 ***
-
+# Actions
 ## ZenHub
 1. Remove existing GitHub projects
 1. Create a single CovidGraph Board in ZenHub
