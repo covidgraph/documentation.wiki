@@ -20,7 +20,6 @@
 * Individual repo README's & code commentary are main source of information 
 * Contributors are responsible for documenting their work in an appropriate place
 * Issues are linked to individual repos but managed on single ZenHub board
-* Pro-actively route conversations from Riot/Matrix to issues, README files or wiki pages.
 
 ***
 # Actions
@@ -40,7 +39,8 @@
 1. Create an issue template to capture details of each data source (what should be included)
 1. Website friendly descriptions managed in CovidGraph_org repo
 1. Update individual repo wikis to redirect to main wiki
-1. Expand Conventions to specify requirements around README & d
+1. Expand Conventions to specify requirements around README & documenting work.
+1. Pro-actively route conversations from Riot/Matrix to issues, README files or wiki pages.
 
 ## Website
 1. Move all Website content held in GitHub files to github/covidgraph_org/website-content
