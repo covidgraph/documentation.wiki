@@ -16,6 +16,8 @@
 * Issues are linked to individual repos but managed on single ZenHub board
 * Pro-actively route conversations from Riot/Matrix to issues, README files or wiki pages.
 
+***
+
 ## ZenHub
 1. Remove existing GitHub projects
 1. Create a single CovidGraph Board in ZenHub
