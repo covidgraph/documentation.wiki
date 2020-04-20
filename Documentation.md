@@ -24,6 +24,7 @@
 1. Dedicated pipelines for Use-Cases and Data-Sources (can have separate pipelines for suggested/loaded data-sources)
 1. Use labels to show suggested data sources and loaded data sources
 1. Create project level labels to ensure consistency
+1. Issues can be created and linked to any repo directly from ZenHub
 1. Create issue templates for each repo. Standardise where possible (e.g. bug reports - what should be requested?). Use templates to assign default owners and labels.
 
 ## Data Sources & Applications
@@ -37,4 +38,4 @@
 1. Move all Website content held in GitHub files to github/covidgraph_org/website-content
 1. Restrict write access to covidgraph_org repo
 
-
+![Proposed Documentation and Issue Tracking Structure](https://github.com/covidgraph/documentation/blob/master/Documentation%20and%20Issues.png)
