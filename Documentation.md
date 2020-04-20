@@ -44,5 +44,6 @@
 
 ## Website
 1. Move all Website content held in GitHub files to github/covidgraph_org/website-content
+1. Update Website to use new location.
 1. Restrict write access to covidgraph_org repo
 
