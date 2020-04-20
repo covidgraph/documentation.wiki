@@ -38,4 +38,8 @@
 1. Move all Website content held in GitHub files to github/covidgraph_org/website-content
 1. Restrict write access to covidgraph_org repo
 
+##Overview
+Large PNG - https://github.com/covidgraph/documentation/blob/master/Documentation%20and%20Issues.png
+Graph File - https://github.com/covidgraph/documentation/blob/master/Documentation%20and%20Issues.graphml
+
 ![Proposed Documentation and Issue Tracking Structure](https://github.com/covidgraph/documentation/blob/master/Documentation%20and%20Issues.png)
