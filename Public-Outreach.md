@@ -29,4 +29,12 @@ http://blog.bruggen.com/2020/04/graphistania-20-episode-6-one-with.html
 
 # Videos
 
+https://www.youtube.com/watch?v=ZUsN4jiKIVY
+
+https://www.youtube.com/watch?v=7ZoxNVhpuGo
+
+https://connected-data.london/2020/04/27/the-voice-of-connected-data/
+
 https://www.youtube.com/watch?v=BHa015s-59s
+
+
