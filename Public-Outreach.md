@@ -4,6 +4,8 @@
 
 ## English
 
+https://www.geekwire.com/2020/software-tools-mining-covid-19-research-studies-go-viral-among-scientists/
+
 https://www.forbes.com/sites/adrianbridgwater/2020/04/17/data-is-in-a-relationship-its-complicated/#459113a267e7
 
 https://www.zdnet.com/article/graph-analytics-and-knowledge-graphs-facilitate-scientific-research-for-covid-19/
