@@ -4,16 +4,23 @@
 
 ## English
 23.04.2020
+
 https://www.geekwire.com/2020/software-tools-mining-covid-19-research-studies-go-viral-among-scientists/
 
 17.04.2020
+
 https://www.forbes.com/sites/adrianbridgwater/2020/04/17/data-is-in-a-relationship-its-complicated/#459113a267e7
 
+09.04.2020
+
 https://www.zdnet.com/article/graph-analytics-and-knowledge-graphs-facilitate-scientific-research-for-covid-19/
+https://searchdatamanagement.techtarget.com/news/252481455/How-graph-data-science-is-helping-the-fight-against-COVID-19
+
+08.04.2020
 
 https://www.computerweekly.com/news/252481355/German-diabetes-institute-uses-graph-database-to-connect-coronavirus-research
 
-https://searchdatamanagement.techtarget.com/news/252481455/How-graph-data-science-is-helping-the-fight-against-COVID-19
+
 
 ## German
 
@@ -26,9 +33,13 @@ https://www.bigdata-insider.de/graphdatenbanken-helfen-bei-der-biomedizinischen-
 
 # Interviews/Podcasts
 
+06.04.2020
+
 http://blog.bruggen.com/2020/04/graphistania-20-episode-6-one-with.html
 
 # Videos
+
+27.04.2020
 
 https://www.youtube.com/watch?v=ZUsN4jiKIVY
 
