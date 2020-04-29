@@ -15,7 +15,7 @@ https://www.forbes.com/sites/adrianbridgwater/2020/04/17/data-is-in-a-relationsh
 
 https://www.zdnet.com/article/graph-analytics-and-knowledge-graphs-facilitate-scientific-research-for-covid-19/
 
-https://searchdatamanagement.techtarget.com/news/252481455/How-graph-data-science-is-helping-the-fight-against-COVID-19
+https://searchdatamanagement.techtarget.com/news/252481455/How-graph-data-science-is-helping-the-fight-against-COVID-19 ✔
 
 08.04.2020
 
@@ -29,7 +29,7 @@ https://e-health-com.de/details-news/covid-wissen-wird-sichtbar/
 
 https://www.bigdata-insider.de/neo4j-unterstuetzt-kampf-gegen-covid-19-a-921664/
 
-https://www.aerzteblatt.de/nachrichten/111942/Coronakrise-Hilfreiche-Tools-fuer-den-medizinischen-Alltag
+https://www.aerzteblatt.de/nachrichten/111942/Coronakrise-Hilfreiche-Tools-fuer-den-medizinischen-Alltag ✔
 
 https://www.bigdata-insider.de/graphdatenbanken-helfen-bei-der-biomedizinischen-forschung-a-777926/
 
