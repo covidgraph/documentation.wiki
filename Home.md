@@ -1,8 +1,8 @@
 ***
 
 ### Server Status
-* [Production server](https://github.com/covidgraph/documentation/wiki/Database-details#production-server): OK
-* [Dev/Test server](https://github.com/covidgraph/documentation/wiki/Dev-Test-server): Rebooting @ 6pm CEST
+* [Production server](https://github.com/covidgraph/documentation/wiki/Database-details#production-server): OK - Reboot with new datamodel planned for 29.04.2020 16:00 CEST - Estimated downtime 5-10 Min
+* [Dev/Test server](https://github.com/covidgraph/documentation/wiki/Dev-Test-server): OK
 
 ***
 Welcome to the documentation wiki for the [[CovidGraph Project|https://covidgraph.org]]! 
