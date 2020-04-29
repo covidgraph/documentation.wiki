@@ -48,7 +48,7 @@ https://www.youtube.com/watch?v=ZUsN4jiKIVY
 
 https://connected-data.london/2020/04/27/the-voice-of-connected-data/
 
-https://www.youtube.com/watch?v=BHa015s-59s
+https://www.youtube.com/watch?v=BHa015s-59s ✔
 
 23.04.2020
 
