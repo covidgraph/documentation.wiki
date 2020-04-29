@@ -52,7 +52,7 @@ https://www.youtube.com/watch?v=BHa015s-59s
 
 23.04.2020
 
-https://www.youtube.com/watch?v=7ZoxNVhpuGo
+https://www.youtube.com/watch?v=7ZoxNVhpuGo ✔
 
 
 
