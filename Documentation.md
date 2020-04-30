@@ -1,9 +1,9 @@
 **Proposed Documentation & Issue Tracking Structure**
 # Overview
-* [Large PNG](https://github.com/covidgraph/documentation/blob/master/Documentation%20and%20Issues.png)
-* [Graph File](https://github.com/covidgraph/documentation/blob/master/Documentation%20and%20Issues.graphml)
+* [Large PNG](https://github.com/covidgraph/documentation/blob/master/diagrams/Documentation%20and%20Issues.png)
+* [Graph File](https://github.com/covidgraph/documentation/blob/master/diagrams/Documentation%20and%20Issues.graphml)
 
-![Proposed Documentation and Issue Tracking Structure](https://github.com/covidgraph/documentation/blob/master/Documentation%20and%20Issues.png)
+![Proposed Documentation and Issue Tracking Structure](https://github.com/covidgraph/documentation/blob/master/diagrams/Documentation%20and%20Issues.png)
 
 # Audiences
 ## General Public
