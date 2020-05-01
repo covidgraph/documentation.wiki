@@ -8,7 +8,7 @@ There are two main ways to interact with ZenHub. Both methods will require you t
 * Login to [Online Web App](https://app.zenhub.com/workspaces/the-covidgraph-board-5e9c02aa9ff5df3379cdec8c/board)
 ![The CovidGraph Board - The default view](https://github.com/covidgraph/documentation/blob/master/screenshots/zenhub/zenhub-default-view.png)
 * Install a [browser extension](https://help.zenhub.com/support/solutions/articles/43000507578-installing-the-zenhub-extension-for-cloud) that adds a ZenHub tab to Github. The ZenHub extension is available for Google Chrome and Mozilla Firefox. The ZenHub web app is also available for Safari and mobile. ZenHub supports the latest three versions for these official browser builds.
-![ZenHub as a GitHub Tab](https://github.com/covidgraph/documentation/blob/master/screenshots/zenhub/zenhub-tab-highlight.png =400px)
+![ZenHub as a GitHub Tab](https://github.com/covidgraph/documentation/blob/master/screenshots/zenhub/zenhub-tab-highlight.png=400px)
 
 ## General Principles
 
