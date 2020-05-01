@@ -1,11 +1,12 @@
 # Overview
 Zenhub is an online issue tracker that allows us to track issues from all of our repos in one place. While the initial view can seem overwhelming ZenHub is simple to use and has sophisticated filtering capabilities that make it easy to focus on only the issues that are important to you.
+See the [ZenHub Help Centre](https://help.zenhub.com/support/home) for more general guidance on using ZenHub.
 
 ## General Principles
-1. We track use cases and data sources as epics in ZenHub. Any related issues should be linked to the relevant epic(s).
+1. We track use cases and data sources as labelled epics in ZenHub. Any related issues should be linked to the relevant epic(s).
 1. We use a single board for all repo issues and rely on filters to provide focused views.
 1. New issues can be created in any repo directly from ZenHub using the most relevant template.
-1. It is useful to initiate conversations against issues (as opposed to Matrix) for future reference.
+1. It is useful to initiate conversations against relevant issues (as opposed to Matrix) for future reference.
 1. You are responsible for issues you are working on.
 
 ## Accessing Zenhub
@@ -25,7 +26,6 @@ Pipelines can be collapsed or expanded as needed.
 * Backlog - Newly created issues land here automatically.
 * In Progress - What the team is currently working on ordered by priority
 * Closed - When an issue is resolved it will automatically move to the closed pipeline. Note, please keep use-cases and data source issues open. Completed data sources can be moved to the Loaded Data Sources pipeline.
-
 * Loaded Data Sources - Data sources that have been sucessfully loaded into CovidGraph should be moved into this pipeline for easy reference. Please do not close issues
 * Use Cases - A list of use cases logged as epics. Activity relating to any of the use cases should be tracked as separate issues linked to the correct epic.
 
@@ -41,16 +41,20 @@ Some repos have issue templates for reporting different types of issues, for exa
 # Managing issues
 When you create or open an issue in ZenHub there is a side panel with additional options to change the status/pipeline of an issue, to add labels, change assignments or link an issue to an epic. We are not currently using milestones, releases or estimates but may do so at some point in the future.
 ![ZenHub as a GitHub Tab](https://github.com/covidgraph/documentation/blob/master/screenshots/zenhub/managing-issues.png)
+
 Issues can also be dragged between pipelines, for example to change status from 'Backlog' to 'In Progress'.
 
 
 # Filtering
-Much of the functionality of ZenHubhub is driven by filters. It is possible to filter the visible isssues by repo, label, epic, assignee or author.
-
-It is possible to use the 'not:' prefix for negation filters.
+The ZenHub Help Centre has a good [guide on filtering the board](https://help.zenhub.com/support/solutions/articles/43000498508--filtering-the-board)
 
 ### Filtering by label
-CovidGraph uses several labels to help streamline issue tracking. The 'data-source' label identifies an issue as a data source. To see a full list of data source including suggested data sources that are either in the backlog or are in progress select the 'data-source'
+CovidGraph uses several labels to help streamline issue tracking.
+* The 'data-source' label identifies an epic as a data source. Related issues do not need to be labelled as data-sources but should be linked to a specifc data souce epic.
+* The 'use-case' label identifies an epics as a use case and again, related issues should be linked to one of more use-cases as epics.
+
+An example showing a filtered list of all data sources including suggested data sources that are either in the backlog or are in progress select the 'data-source'
+
 ![Data Source Label Filter](https://github.com/covidgraph/documentation/blob/master/screenshots/zenhub/data-source-label-filter-highlight.png)
 
 ### Filtering by Repo
