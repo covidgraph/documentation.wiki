@@ -3,12 +3,12 @@ Zenhub is an online issue tracker that allows us to track issues from all of our
 
 
 ## Accessing Zenhub
-There are two main ways to interact with ZenHub. Both methods will require you to login using your GitHub account details. You will need to be a member of the CovidGraph GitHub organisation in order to create and manage issues. 
+There are two main ways to interact with ZenHub. Both methods will require you to login using your GitHub account details. You will need to be a member of the CovidGraph GitHub organisation in order to create and manage issues.
 
 * Login to [Online Web App](https://app.zenhub.com/workspaces/the-covidgraph-board-5e9c02aa9ff5df3379cdec8c/board)
-![The CovidGraph Board - The default view](https://github.com/covidgraph/documentation/blob/master/screenshots/zenhub/Zenhub default view.png)
+![The CovidGraph Board - The default view](https://github.com/covidgraph/documentation/blob/master/screenshots/zenhub/zenhub-default-view.png)
 * Install a [browser extension](https://help.zenhub.com/support/solutions/articles/43000507578-installing-the-zenhub-extension-for-cloud) that adds a ZenHub tab to Github. The ZenHub extension is available for Google Chrome and Mozilla Firefox. The ZenHub web app is also available for Safari and mobile. ZenHub supports the latest three versions for these official browser builds.
-![ZenHub as a GitHub Tab](https://github.com/covidgraph/documentation/blob/master/screenshots/zenhub/ZenHub Tab Highlight.png=400px)
+![ZenHub as a GitHub Tab](https://github.com/covidgraph/documentation/blob/master/screenshots/zenhub/zenhub-tab-highlight.png =400px)
 
 ## General Principles
 
@@ -23,10 +23,9 @@ There are two main ways to interact with ZenHub. Both methods will require you t
 
 # Definitive List of CovidGraph Data Sources
 
-![Filter on Data Source Epic](https://github.com/covidgraph/documentation/blob/master/screenshots/zenhub/Cord-19%20Epic%20filter-highlights.png)
+![Filter on Data Source Epic](https://github.com/covidgraph/documentation/blob/master/screenshots/zenhub/cord-19-epic-filter-highlights.png)
 
 
-![TEST](screenshots/zenhub/Data Source Label filter-highlight.png)
 
 
 ![Proposed Documentation and Issue Tracking Structure](https://github.com/covidgraph/documentation/blob/master/diagrams/Documentation%20and%20Issues.png)
