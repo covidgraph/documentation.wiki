@@ -6,7 +6,7 @@ There are two main ways to interact with ZenHub. Both methods will require you t
 
 ###  Login to [Online Web App](https://app.zenhub.com/workspaces/the-covidgraph-board-5e9c02aa9ff5df3379cdec8c/board)
 ![The CovidGraph Board - The default view](https://github.com/covidgraph/documentation/blob/master/screenshots/zenhub/zenhub-default-view.png)
-#### Install a browser extension
+### Install a browser extension
 Install a [browser extension](https://help.zenhub.com/support/solutions/articles/43000507578-installing-the-zenhub-extension-for-cloud) that adds a ZenHub tab to Github. The ZenHub extension is available for Google Chrome and Mozilla Firefox. The ZenHub web app is also available for Safari and mobile. ZenHub supports the latest three versions for these official browser builds.
 ![ZenHub as a GitHub Tab](https://github.com/covidgraph/documentation/blob/master/screenshots/zenhub/zenhub-tab-highlight.png)
 
@@ -20,19 +20,39 @@ Install a [browser extension](https://help.zenhub.com/support/solutions/articles
 
 # Creating New issues
 It is easy to create new issues from ZenHub by clicking the green 'New Issue' button at the top left of the screen. Note that if you click the '+' you will get additional options and can create milestones and releases.
-
+1. Choose a Repo
 When the new issue dialog opens you can select a repo in which to create your issue. The default is 'covidgraph/documentation'
 ![ZenHub as a GitHub Tab](https://github.com/covidgraph/documentation/blob/master/screenshots/zenhub/new-issue-choose-repo.png)
+1. Choose a template
+Some repos have issue templates for reporting different types of issues, for example use-cases, data sources and bugs. Templates also help to label issues consistently and to prompt for the correct information from the outset.
+![ZenHub as a GitHub Tab](https://github.com/covidgraph/documentation/blob/master/screenshots/zenhub/new-issue-choose-template.png)
+
+# Pipelines
+Zenhub calls its columns 'pipelines' and we have chosen to keep these as simple as possible. Currently there are five pipelines two of which are used to separate use cases and loaded data sources for easy reference.
+
+Pipelines can be collapsed or expanded as needed.
+
+* Backlog - Newly created issues land here automatically.
+* In Progress - What the team is currently working on ordered by priority
+* Closed - When an issue is resolved it will automatically move to the closed pipeline. Note, please keep use-cases and data source issues open. Completed data sources can be moved to the Loaded Data Sources pipeline.
+
+* Loaded Data Sources - Data sources that have been sucessfully loaded into CovidGraph should be moved into this pipeline for easy reference. Please do not close issues
+* Use Cases - A list of use cases logged as epics. Activity relating to any of the use cases should be tracked as separate issues linked to the correct epic.
 
 
-# Managing Data Sources
-* Adding a Data Sources
+# Filtering
+Much of the functionality of ZenHubhub is driven by filters. It is possible to filter the visible isssues by repo, label, epic, assignee or author.
 
-# Definitive List of CovidGraph Data Sources
+It is possible to use the 'not:' prefix for negation filters.
 
+### Filtering by label
+CovidGraph uses several labels to help streamline issue tracking. The 'data-source' label identifies an issue as a data source. To see a full list of data source including suggested data sources that are either in the backlog or are in progress select the 'data-source'
+![Data Source Label Filter](https://github.com/covidgraph/documentation/blob/master/screenshots/zenhub/data-source-label-filter-highlight.png)
+
+### Filtering by Repo
+For example, to see only the issues in the Visual Graph Explorer repo simply untick everything except 'visual-graph-explorer'
+![Filter on Repo](https://github.com/covidgraph/documentation/blob/master/screenshots/zenhub/vge-repo-filter-highlight.png)
+
+### Filtering on epics
+There are two ways to filter on epics. Firstly from the main filter or by using the 'Filter on Epic' button that is built into all epic issue cards on teh board by default.
 ![Filter on Data Source Epic](https://github.com/covidgraph/documentation/blob/master/screenshots/zenhub/cord-19-epic-filter-highlights.png)
-
-
-
-
-![Proposed Documentation and Issue Tracking Structure](https://github.com/covidgraph/documentation/blob/master/diagrams/Documentation%20and%20Issues.png)
