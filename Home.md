@@ -46,6 +46,7 @@ There are several repos that make up the CovidGraph Project. You can see the ful
 We manage and track issues, data sources and use-cases using ZenHub.
 * [The CovidGraph Board](https://app.zenhub.com/workspaces/the-covidgraph-board-5e9c02aa9ff5df3379cdec8c/board?)
 * [ZenHub Guidance](https://github.com/covidgraph/documentation/wiki/ZenHub)
+
 CovidGraph has several active communication channels in Riot/Matrix which are good places to ask questions and find answers. As a general rule of thumb we try to ensure that we capture any useful information in ways that make it easier to find again in future. Please consider if your question may better be raised as an issue or if your observation may better be added to a wiki page and signposted from the Matrix/Riot channels. **Ultimately there is no wrong way to do things and we actively encourage engagement however you feel comfortable.**
 
 # Help Wanted
