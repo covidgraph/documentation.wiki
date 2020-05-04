@@ -38,12 +38,13 @@ When the new issue dialog opens you can select a repo in which to create your is
 Some repos have issue templates for reporting different types of issues, for example use-cases, data sources and bugs. Templates also help to label issues consistently and to prompt for the correct information from the outset.
 ![ZenHub as a GitHub Tab](https://github.com/covidgraph/documentation/blob/master/screenshots/zenhub/new-issue-choose-template.png)
 
+Note that it is still possible to create issues from GitHub itself but you will need to browse to the correct repo and its associated issue tracker.
+
 # Managing issues
 When you create or open an issue in ZenHub there is a side panel with additional options to change the status/pipeline of an issue, to add labels, change assignments or link an issue to an epic. We are not currently using milestones, releases or estimates but may do so at some point in the future.
 ![ZenHub as a GitHub Tab](https://github.com/covidgraph/documentation/blob/master/screenshots/zenhub/managing-issues.png)
 
 Issues can also be dragged between pipelines, for example to change status from 'Backlog' to 'In Progress'.
-
 
 # Filtering
 The ZenHub Help Centre has a good [guide on filtering the board](https://help.zenhub.com/support/solutions/articles/43000498508--filtering-the-board)

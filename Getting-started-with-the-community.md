@@ -21,28 +21,29 @@ We have a main room with everyone and a couple of sub groups for specific topics
 	- CovidGraph Visualization
 	- CovidGraph Data Sources
 	- CovidGraph Use Cases
-        - CovdidGraph Data Analysis
-
-
+  - CovdidGraph Data Analysis
 
 ### Matrix and Riot Guide
 https://www.snoyman.com/blog/2018/05/guide-to-matrix-riot
 
+# Repositories
+
+There are several repos that make up the CovidGraph Project. You can see the full list of [Repositories on the CovidGraph GitHub Team Page](https://github.com/covidgraph) but a few key repos are:
+* [/covidgraph/documentation]: The project's main wiki and project level issue tracker live here. A list of suggested, in-progress and loaded data sources are tracked as epics in ZenHub.
+* [/covidgraph/motherlode](https://github.com/covidgraph/motherlode): Pipeline for running all dataloader scripts for covidgraph in a controlled manner. All loaded data sources are registered with additional metadata in [data_sources_registry](https://github.com/covidgraph/motherlode/blob/master/motherlode/data_sources_registry.py)
+* [/covidgraph/data_template](https://github.com/covidgraph/data_template): Template for covidgraph data loader
+* [/covidgraph/visual-graph-explorer](https://github.com/covidgraph/visual-graph-explorer): A simple graph explorer leveraging yFiles for HTML, neo4j bolt, implemented using VueJS and Vuetify
+* [/covidgraph/covidgraph_org](https://github.com/covidgraph/covidgraph_org): Repo for the public website https://covidgraph.org.
+
+# Issue Tracking
+We manage and track issues using ZenHub.
+* [The CovidGraph Board](https://app.zenhub.com/workspaces/the-covidgraph-board-5e9c02aa9ff5df3379cdec8c/board?)
+* [ZenHub Guidance](https://github.com/covidgraph/documentation/wiki/ZenHub)
+
 # Help Wanted
-* [All Help Wanted](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22) _*excludes Visual Data Explorer - see below_
-* [Communication Help Wanted](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+project%3Acovidgraph%2Fdocumentation%2F2+label%3A%22help+wanted%22)
-* [Data Sources Help Wanted](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22+project%3Acovidgraph%2Fdocumentation%2F1)
-* [Data Analysis Help Wanted](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22+project%3Acovidgraph%2Fdocumentation%2F5)
-* [Use Cases Help Wanted](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22+project%3Acovidgraph%2Fdocumentation%2F4)
-* [Visual Data Explorer Help Wanted](https://github.com/covidgraph/visual-graph-explorer/labels/help%20wanted)
+* Check the Zenhub [CovidGraph Board for any issues tagged as 'help wanted'](https://app.zenhub.com/workspaces/the-covidgraph-board-5e9c02aa9ff5df3379cdec8c/board?labels=help%20wanted&repos=251283493,249963498,250642826,249955741,252452561,257212226,249677899,248512309,254379086,254310898,254353397,259324438,252660505,252680515&showPRs=false). The ZenHub board includes issues from all repos but you can filter by specific repos if you prefer.
 
-# Organization
-
-We organize work packages and issues at https://github.com/covidgraph/documentation/issues
-
-See [Issue Trackers](https://github.com/covidgraph/documentation/wiki/Issue-Trackers) for more information on how and where to log issues or ask for help.
-
-# Website 
+# Website
 
 Network & community are important. It would be great to add you to the team on our website: https://covidgraph.org/team
 

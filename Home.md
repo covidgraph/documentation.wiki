@@ -1,73 +1,70 @@
-***
-
 ### Server Status
 * [Production server](https://github.com/covidgraph/documentation/wiki/Database-details#production-server): OK
 * [Dev/Test server](https://github.com/covidgraph/documentation/wiki/Dev-Test-server): OK
 
 ***
-Welcome to the documentation wiki for the [[CovidGraph Project|https://covidgraph.org]]! 
-The project is broken down into the following broad areas. The best place to start is the [Getting started with the community](https://github.com/covidgraph/documentation/wiki/Getting-started-with-the-community) wiki page but you can find more detail and guidance below. If you would like to see how you can help you can reach out to any of the contacts listed below or you can check the [issue tracker for issues tagged with the 'help wanted' label.](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22). 
-
-
+### Welcome to the [Covid*Graph Project](https://covidgraph.org)
+***
 
 # Communication
-* [GitHub Communication Project & Issue Tracker](https://github.com/covidgraph/documentation/projects/2)
-* [See a list of 'help wanted' Communication issues](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+project%3Acovidgraph%2Fdocumentation%2F2+label%3A%22help+wanted%22)
-* Martin Preusse (Kaiser & Preusse) @mpreusse:matrix.org (Community)
-* Axel Morgner (Structr) @amorgner:matrix.org (Website)
-* Jamie Munro @jiros:matrix.org (Documentation)
-* Mark Collins @hlmxteam:matrix.org (Documentation)
 
-|  | Description | Guidance 
-| --- | --- | --- |
-| Community | The CovidGraph community is  diverse team of scientists, developers and data people from academia and industry. Communication is facilitated through Riot and Matrix. | [Getting started with the community](https://github.com/covidgraph/documentation/wiki/Getting-started-with-the-community)|
-| CovidGraph.org Website  | The public website https://covidgraph.org is a custom website based on a bootstrap template, running on/built with Structr. | [covidgraph/covidgraph_org](https://github.com/covidgraph/covidgraph_org)|  
-| Documentation |  | | 
-|  Contributors | Coming soon. A list of contributors and available skillsets. | |  
+We use [Matrix](https://matrix.org/) to communicate. It's a free and federated Slack. [Riot](https://about.riot.im/) is the standard client for Matrix and there is ample [online guidance](https://www.snoyman.com/blog/2018/05/guide-to-matrix-riot).
 
-# Data Sources
-* [GitHub Data Sources Project Board](https://github.com/covidgraph/documentation/projects/1)
-* [See a list of 'help wanted' Data Sources issues](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22+project%3Acovidgraph%2Fdocumentation%2F1)
-* Tim Bleimehl @tim.bleimehl:meet.dzd-ev.de
-* Martin Preusse (Kaiser & Preusse) @mpreusse:matrix.org
-* Darko Križić (Prodyna) @dkrizic:matrix.org 
+#### How to get started:
 
-|  | Description | Guidance 
-| --- | --- | --- | 
-| [List of Data Sources](https://github.com/covidgraph/documentation/projects/1) | Data Sources are tracked as issues labelled as 'data sources'. Suggested data sources should be tagged as 'enhancements' and and statistical sources should be tagged as 'numeric'. |[Adding your own data to the graph](https://github.com/covidgraph/documentation/wiki/Adding-your-own-data-to-the-graph) |
-| Data Enrichment |   | [Connecting to CovidGraph](https://github.com/covidgraph/documentation/wiki/Database-details)<br>[Helpful Queries](https://github.com/covidgraph/documentation/blob/master/helpfull-queries.md)| 
-| Database Administration |   | | 
+1. Download Riot or start the web app: [https://about.riot.im/downloads](https://about.riot.im/downloads)
+2. When asked to login/signup: create a free account on the matrix.org homeserver
+3. To join our main room:
+  - click 'explore'
+  - search for our room
+  - click join: `#covidgraph:meet.dzd-ev.de`
 
-# Data Analysis
-* [GitHub Data Analysis Project Board](https://github.com/covidgraph/documentation/projects/5)
-* [See a list of 'help wanted' Data Analysis issues](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22+project%3Acovidgraph%2Fdocumentation%2F5)
-* Martin Preusse (Kaiser & Preusse) @mpreusse:matrix.org
+It would help if you set your full name in your Riot profile and if you introduced yourself in the main room.
 
-|  | Description | Guidance 
-| --- | --- | --- | 
-| | | | | 
+## Structure on Matrix
 
-# Use Cases
-* [GitHub Use Cases Project Board](https://github.com/covidgraph/documentation/projects/4)
-* [See a list of 'help wanted' Use Case issues](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22+project%3Acovidgraph%2Fdocumentation%2F4)
-* Juliane Zimmermann julizi:matrix.org
-* Christopher Hemberger @christopher.hemberger:matrix.org
+We have a main room with everyone and a couple of sub groups for specific topics. We try to organize and to make sure that everyone is in the right groups. Contact Martin Preusse if you would like to be added to any of the rooms.
 
-|  | Description | Guidance 
-| --- | --- | --- | 
-|Use Cases| | [Preliminary ideas for use cases](https://github.com/covidgraph/documentation/wiki/Preliminary-Ideas-for-Use-Cases)| 
-|Use Case Queries||[Helpful Queries](https://github.com/covidgraph/documentation/blob/master/helpfull-queries.md)|
+- CovidGraph (main room)
+- CovidGraph Communication
+- CovidGraph Infrastructure
+- CovidGraph Visualization
+- CovidGraph Data Sources
+- CovidGraph Use Cases
+- CovdidGraph Data Analysis
 
-# Visualization
-* [Visual Graph Explorer Issue Tracker](https://github.com/covidgraph/visual-graph-explorer/issues)
-* [See a list of 'help wanted' Visual Graph Explorer issues](https://github.com/covidgraph/visual-graph-explorer/labels/help%20wanted)
-* Sebastian Müller (yWorks) @sebastian.mueller:matrix.org
+# Repositories
+There are several repos that make up the CovidGraph Project. You can see the full list of [Repositories on the CovidGraph GitHub Team Page](https://github.com/covidgraph) but a few key repos are:
+* **[/covidgraph/documentation](https://github.com/covidgraph/documentation)** : The project's main wiki and project level issue tracker live here. A list of suggested, in-progress and loaded data sources are tracked as epics in ZenHub.
+* **[/covidgraph/motherlode](https://github.com/covidgraph/motherlode)**: Pipeline for running all dataloader scripts for covidgraph in a controlled manner. All loaded data sources are registered with additional metadata in [data_sources_registry](https://github.com/covidgraph/motherlode/blob/master/motherlode/data_sources_registry.py)
+* **[/covidgraph/data_template](https://github.com/covidgraph/data_template)**: Template for covidgraph data loader
+* **[/covidgraph/visual-graph-explorer](https://github.com/covidgraph/visual-graph-explorer)**: A simple graph explorer leveraging yFiles for HTML, neo4j bolt, implemented using VueJS and Vuetify
+* **[/covidgraph/covidgraph_org](https://github.com/covidgraph/covidgraph_org)**: Repo for the public website https://covidgraph.org.
 
-|  | Description | Guidance 
-| --- | --- | --- | 
-|[Visual Graph Explorer](https://live.yworks.com/covidgraph)|A sample application that can be used as a template to browse the "covid-graph"| [covidgraph/visual-graph-explorer](https://github.com/covidgraph/visual-graph-explorer/)| 
-|[Staging Visual Graph Explorer](https://live.yworks.com/covidgraph/?db=staging)|Staging/Dev version of Visual Graph Explorer| |
-|Graphileon Dashboards (work in progress)|A couple of dashboards: <br/>Papers <br/> Patents <br/> Hetionet <br/> Charts per country |https://covidgraph.graphileon.com/#!/dashboard/home|
-|Data Presentation| Information about presenting data consistently including user interface and theming. |[Data Presentation](https://github.com/covidgraph/documentation/wiki/Data-Presentation) | 
+# Issue Tracking
 
+We manage and track issues, data sources and use-cases using ZenHub.
+* [The CovidGraph Board](https://app.zenhub.com/workspaces/the-covidgraph-board-5e9c02aa9ff5df3379cdec8c/board?)
+* [ZenHub Guidance](https://github.com/covidgraph/documentation/wiki/ZenHub)
+CovidGraph has several active communication channels in Riot/Matrix which are good places to ask questions and find answers. As a general rule of thumb we try to ensure that we capture any useful information in ways that make it easier to find again in future. Please consider if your question may better be raised as an issue or if your observation may better be added to a wiki page and signposted from the Matrix/Riot channels. **Ultimately there is no wrong way to do things and we actively encourage engagement however you feel comfortable.**
 
+# Help Wanted
+* Check the Zenhub [CovidGraph Board for any issues tagged as 'help wanted'](https://app.zenhub.com/workspaces/the-covidgraph-board-5e9c02aa9ff5df3379cdec8c/board?labels=help%20wanted&repos=251283493,249963498,250642826,249955741,252452561,257212226,249677899,248512309,254379086,254310898,254353397,259324438,252660505,252680515&showPRs=false). The ZenHub board includes issues from all repos but you can filter by specific repos if you prefer.
+
+# Website
+
+Network & community are important. It would be great to add you to the team on our website: https://covidgraph.org/team
+
+Please reach out to Axel Morgner (@amorgner:matrix.org). We need a picture and a short profile. You should be in our Matrix room and stay in touch with the team.
+
+# CovidGraph Key Contacts
+* **Martin Preusse (Kaiser & Preusse)** @mpreusse:matrix.org (Community, Data Sources)
+* **Axel Morgner (Structr)** @amorgner:matrix.org (Website)
+* **Jamie Munro** @jiros:matrix.org (Documentation, Zenhub)
+* **Mark Collins** @hlmxteam:matrix.org (Documentation)
+* **Tim Bleimehl** @tim.bleimehl:meet.dzd-ev.de (Data sources, data_sources_registry)
+* **Darko Križić (Prodyna)** @dkrizic:matrix.org (Data Sources)
+* **Juliane Zimmermann** julizi:matrix.org (Use Cases)
+* **Christopher Hemberger** @christopher.hemberger:matrix.org (Use Cases)
+* **Sebastian Müller (yWorks)** @sebastian.mueller:matrix.org (Visual Graph Explorer)
+* **Tom Zeppenfeldt (Graphileon)** @graphileon:matrix.org (Graphileon Dashboard)
