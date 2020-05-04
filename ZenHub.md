@@ -10,7 +10,7 @@ See the [ZenHub Help Centre](https://help.zenhub.com/support/home) for more gene
 1. You are responsible for issues you are working on.
 
 ## Accessing Zenhub
-There are two main ways to interact with ZenHub. Both methods will require you to login using your GitHub account details. You will need to be a member of the CovidGraph GitHub organisation in order to create and manage issues.
+There are two main ways to interact with ZenHub. Both methods will require you to login using your GitHub account details. You will need to be a member of the CovidGraph GitHub organisation in order to create and manage issues. Please send your GitHub username to Jamie Munro (@jiros:matrix.org) to be added.
 
 ###  Login to [The CovidGraph Board](https://app.zenhub.com/workspaces/the-covidgraph-board-5e9c02aa9ff5df3379cdec8c/board) online
 ![The CovidGraph Board - The default view](https://github.com/covidgraph/documentation/blob/master/screenshots/zenhub/zenhub-default-view.png)
