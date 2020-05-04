@@ -49,7 +49,7 @@ We manage and track issues, data sources and use-cases using ZenHub.
 CovidGraph has several active communication channels in Riot/Matrix which are good places to ask questions and find answers. As a general rule of thumb we try to ensure that we capture any useful information in ways that make it easier to find again in future. Please consider if your question may better be raised as an issue or if your observation may better be added to a wiki page and signposted from the Matrix/Riot channels. **Ultimately there is no wrong way to do things and we actively encourage engagement however you feel comfortable.**
 
 # Help Wanted
-* Check the Zenhub [CovidGraph Board for any issues tagged as 'help wanted'](https://app.zenhub.com/workspaces/the-covidgraph-board-5e9c02aa9ff5df3379cdec8c/board?labels=help%20wanted&repos=251283493,249963498,250642826,249955741,252452561,257212226,249677899,248512309,254379086,254310898,254353397,259324438,252660505,252680515&showPRs=false). The ZenHub board includes issues from all repos but you can filter by specific repos if you prefer.
+Check the Zenhub [CovidGraph Board for any issues tagged as 'help wanted'](https://app.zenhub.com/workspaces/the-covidgraph-board-5e9c02aa9ff5df3379cdec8c/board?labels=help%20wanted&repos=251283493,249963498,250642826,249955741,252452561,257212226,249677899,248512309,254379086,254310898,254353397,259324438,252660505,252680515&showPRs=false). The ZenHub board includes issues from all repos but you can filter by specific repos if you prefer.
 
 # Website
 
