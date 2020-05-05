@@ -33,6 +33,9 @@ https://www.aerzteblatt.de/nachrichten/111942/Coronakrise-Hilfreiche-Tools-fuer-
 
 https://www.bigdata-insider.de/graphdatenbanken-helfen-bei-der-biomedizinischen-forschung-a-777926/
 
+05.05.2020
+
+https://www.bigdata-insider.de/covid-19-knowledge-graph-daten-verknuepfen-gemeinsam-forschen-a-927691/
 
 # Interviews/Podcasts
 
