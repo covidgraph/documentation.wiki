@@ -25,17 +25,27 @@ https://www.computerweekly.com/news/252481355/German-diabetes-institute-uses-gra
 
 ## German
 
-https://e-health-com.de/details-news/covid-wissen-wird-sichtbar/ ✔
-
-https://www.bigdata-insider.de/neo4j-unterstuetzt-kampf-gegen-covid-19-a-921664/
-
-https://www.aerzteblatt.de/nachrichten/111942/Coronakrise-Hilfreiche-Tools-fuer-den-medizinischen-Alltag ✔
-
-https://www.bigdata-insider.de/graphdatenbanken-helfen-bei-der-biomedizinischen-forschung-a-777926/
-
 05.05.2020
 
 https://www.bigdata-insider.de/covid-19-knowledge-graph-daten-verknuepfen-gemeinsam-forschen-a-927691/
+
+28.04.2020
+
+https://e-health-com.de/details-news/covid-wissen-wird-sichtbar/ ✔
+
+15.04.2020
+
+https://www.aerzteblatt.de/nachrichten/111942/Coronakrise-Hilfreiche-Tools-fuer-den-medizinischen-Alltag ✔
+
+
+14.04.2020
+
+https://www.bigdata-insider.de/neo4j-unterstuetzt-kampf-gegen-covid-19-a-921664/
+
+03.12.2018
+
+https://www.bigdata-insider.de/graphdatenbanken-helfen-bei-der-biomedizinischen-forschung-a-777926/
+
 
 # Interviews/Podcasts
 
