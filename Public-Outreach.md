@@ -25,7 +25,7 @@ https://www.computerweekly.com/news/252481355/German-diabetes-institute-uses-gra
 
 ## German
 
-https://e-health-com.de/details-news/covid-wissen-wird-sichtbar/
+https://e-health-com.de/details-news/covid-wissen-wird-sichtbar/ ✔
 
 https://www.bigdata-insider.de/neo4j-unterstuetzt-kampf-gegen-covid-19-a-921664/
 
