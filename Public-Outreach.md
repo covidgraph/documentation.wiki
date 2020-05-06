@@ -27,7 +27,7 @@ https://www.computerweekly.com/news/252481355/German-diabetes-institute-uses-gra
 
 05.05.2020
 
-https://www.bigdata-insider.de/covid-19-knowledge-graph-daten-verknuepfen-gemeinsam-forschen-a-927691/
+https://www.bigdata-insider.de/covid-19-knowledge-graph-daten-verknuepfen-gemeinsam-forschen-a-927691/ ✔
 
 28.04.2020
 
