@@ -4,8 +4,6 @@ Feel free to use the CovidGraph Data Sources room in Matrix for any further ques
 ### 1. Check which data is already in the knowledge graph
 * Check the definitive list of data sources in [ZenHub](https://app.zenhub.com/workspaces/the-covidgraph-board-5e9c02aa9ff5df3379cdec8c/board?labels=data%20source&repos=251283493,249963498,250642826&showPRs=false)
 * If it doesn't already exist, create an issue in ZenHub in the 'covidgraph/documentation' repo (this is the default) and select the 'Data Source Template'
-* Please use the following format in the issue body:
-
 * If the data source is numeric also add the `numeric` label.
 * Assign the issue to yourself and anyone else you know will be interested/working on the data source.
 * If needed, add if your loading script has a dependency on other data. If you are linking your newly added data to existing nodes, check the sourceguid properties on these nodes to determine the dependencies.
