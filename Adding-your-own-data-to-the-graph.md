@@ -19,7 +19,7 @@ Feel free to use the CovidGraph Data Sources room in Matrix for any further ques
 * Make sure that each node/relationship you import has these two properties:
 * Add a unique sourceguid property to the nodes/relationships you create, so we can trace back where data comes from.
 * If possible, add a sourceroutine property that refers to the script/query that imported the data.
-### 5. Think about data modeling
+### 5. Think about data modelling
 * Check the existing model for the graph.
 * Re-use existing node labels and relationship types if possible. If not possible, document the usecase for your node label and relationship.
 * Create indexes/constraints if necessary. This will make the data faster to search, and also ensure quality (e.g. a given property must exist)
