@@ -14,7 +14,7 @@ We use [Matrix](https://matrix.org/) to communicate. It's a free and federated S
 
 1. Download Riot or start the web app: [https://about.riot.im/downloads](https://about.riot.im/downloads)
 2. When asked to login/signup: create a free account on the matrix.org homeserver
-3. To join our main room, click 'explore', search for our room and then click join: `#covidgraph:meet.dzd-ev.de`
+3. To join our main room: click 'explore', enter `#covidgraph:meet.dzd-ev.de` in the search field, click the 'join' button that should appear at the end of search field (the search result pane will say 'No rooms to show' which is normal)
 
 It would help if you set your full name in your Riot profile and if you introduced yourself in the main room.
 
