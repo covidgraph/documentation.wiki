@@ -11,6 +11,9 @@ https://www.geekwire.com/2020/software-tools-mining-covid-19-research-studies-go
 
 https://www.forbes.com/sites/adrianbridgwater/2020/04/17/data-is-in-a-relationship-its-complicated/#459113a267e7 ✔
 
+10.04.2020
+https://www.nextplatform.com/2020/04/10/graphing-the-coronavirus-pandemic/?utm_source=GaggleAMP-Neo4j&utm_medium=LinkedIn%20(GaggleAMP)&utm_campaign=none%20(GaggleAMP)&utm_content=graphing-the-coronavirus-pandemic-by-jeffrey-burt-via-the-next-2521111
+
 09.04.2020
 
 https://www.zdnet.com/article/graph-analytics-and-knowledge-graphs-facilitate-scientific-research-for-covid-19/
