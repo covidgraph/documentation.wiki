@@ -3,6 +3,9 @@
 # Articles about CovidGraph
 
 ## English
+13.04.2020
+https://semiengineering.com/covid-19-tech-bits-april-14/
+
 23.04.2020
 
 https://www.geekwire.com/2020/software-tools-mining-covid-19-research-studies-go-viral-among-scientists/
