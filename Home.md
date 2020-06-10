@@ -74,7 +74,6 @@ If you are an active contributor to the project, you are welcome to add a sectio
 * **Tim Bleimehl (DZD)** @tim.bleimehl:meet.dzd-ev.de (Data sources, data_sources_registry)
 * **Darko Križić (Prodyna)** @dkrizic:matrix.org (Data Sources)
 * **Juliane Zimmermann** julizi:matrix.org (Use Cases)
-* **Christopher Hemberger** @christopher.hemberger:matrix.org (Use Cases)
 * **Sebastian Müller (yWorks)** @sebastian.mueller:matrix.org (Visual Graph Explorer)
 * **Tom Zeppenfeldt (Graphileon)** @graphileon:matrix.org (Graphileon Dashboard)
 * **Anke Pachauer** @anke_pachauer:matrix.org (Marketing & Communications)
