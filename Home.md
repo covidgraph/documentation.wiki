@@ -70,7 +70,7 @@ If you are an active contributor to the project, you are welcome to add a sectio
 * **Alexander Jarasch (DZD)** @alexander.jarasch:meet.dzd-ev.de (Data Sources)
 * **Axel Morgner (Structr)** @amorgner:matrix.org (Website)
 * **Jamie Munro** @jiros:matrix.org (Documentation, Zenhub)
-* **Mark Collins** @hlmxteam:matrix.org (Documentation)
+* **Mark Collins** @hlmxteam:matrix.org (Data Sources, Hetionet)
 * **Tim Bleimehl (DZD)** @tim.bleimehl:meet.dzd-ev.de (Data sources, data_sources_registry)
 * **Darko Križić (Prodyna)** @dkrizic:matrix.org (Data Sources)
 * **Juliane Zimmermann** julizi:matrix.org (Use Cases)
