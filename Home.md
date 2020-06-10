@@ -14,7 +14,7 @@ We use [Matrix](https://matrix.org/) to communicate. It's a free and federated S
 
 1. Download Riot or start the web app: [https://about.riot.im/downloads](https://about.riot.im/downloads)
 2. When asked to login/signup: create a free account on the matrix.org homeserver
-3. To join our main room: click 'explore', enter `#covidgraph:meet.dzd-ev.de` in the search field, click the 'join' button that should appear at the end of search field (the search result pane will say 'No rooms to show' which is normal)
+3. To join our main room, click 'explore', search for our room and then click join: `#covidgraph:meet.dzd-ev.de`
 
 It would help if you set your full name in your Riot profile and if you introduced yourself in the main room.
 
@@ -55,14 +55,29 @@ Network & community are important. It would be great to add you to the team on o
 
 Please reach out to Axel Morgner (@amorgner:matrix.org). We need a picture and a short profile. You should be in our Matrix room and stay in touch with the team.
 
+# LinkedIn & Social Media
+
+CovidGraph has active social media channels which we encourage our community to promote and share.
+
+## LinkedIn
+https://www.linkedin.com/company/covidgraph/about/
+If you are an active contributor to the project, you are welcome to add a section to their profiles to promote any work you have been doing for CovidGraph. We suggest adding a new employment section and select CovidGraph as the employer as opposed to adding a new Volunteer section as you will then appear on the people tab of CovidGraph's LinkedIn page. You can select part-time and mention in the title you choose that the role is voluntary.
+
+## Twitter
+https://twitter.com/CovidGraph
+
 # CovidGraph Key Contacts
 * **Martin Preusse (Kaiser & Preusse)** @mpreusse:matrix.org (Community, Data Sources)
+* **Alexander Jarasch (DZD)** @alexander.jarasch:meet.dzd-ev.de (Data Sources)
 * **Axel Morgner (Structr)** @amorgner:matrix.org (Website)
 * **Jamie Munro** @jiros:matrix.org (Documentation, Zenhub)
 * **Mark Collins** @hlmxteam:matrix.org (Documentation)
-* **Tim Bleimehl** @tim.bleimehl:meet.dzd-ev.de (Data sources, data_sources_registry)
+* **Tim Bleimehl (DZD)** @tim.bleimehl:meet.dzd-ev.de (Data sources, data_sources_registry)
 * **Darko Križić (Prodyna)** @dkrizic:matrix.org (Data Sources)
 * **Juliane Zimmermann** julizi:matrix.org (Use Cases)
 * **Christopher Hemberger** @christopher.hemberger:matrix.org (Use Cases)
 * **Sebastian Müller (yWorks)** @sebastian.mueller:matrix.org (Visual Graph Explorer)
 * **Tom Zeppenfeldt (Graphileon)** @graphileon:matrix.org (Graphileon Dashboard)
+* ** Anke Pachauer (Structr)** @anke_pachauer:matrix.org (Marketing & Communications)
+* ** Claudia Remlinger (Neo4j)** @cremlinger:matrix.org (Marketing & Communications)
+* ** Alexander Erdl (Neo4j)** @alekusi.neo:matrix.org (Marketing & Communications)
