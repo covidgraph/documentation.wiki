@@ -57,7 +57,7 @@ Please reach out to Axel Morgner (@amorgner:matrix.org). We need a picture and a
 
 # LinkedIn & Social Media
 
-CovidGraph has active social media channels which we encourage our community to promote and share.
+CovidGraph has anactive Twitter and LinkedIn presence and we encourage our community to engage, promote and share news about the project.
 
 ## LinkedIn
 https://www.linkedin.com/company/covidgraph/about/

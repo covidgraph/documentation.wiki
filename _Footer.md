@@ -8,6 +8,7 @@
 [Neo4j](https://neo4j.com/) |
 [Prodyna](https://www.prodyna.com/) |
 [Qnit](https://www.qnit.de/en/) |
+[S-cubed](https://www.s-cubed-global.com/) |
 [Structr](https://structr.com/) |
 [Uni Freiburg](https://www.uni-freiburg.de/?set_language=en) |
 [yWorks](https://www.yworks.com/) |
