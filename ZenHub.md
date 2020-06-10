@@ -26,7 +26,7 @@ Pipelines can be collapsed or expanded as needed.
 * Backlog - Newly created issues from any repo land here automatically.
 * In Progress - What the team is currently working on ordered by priority
 * Closed - When an issue is resolved it will automatically move to the closed pipeline. Note, please keep use-cases and data source issues open. Completed data sources can be moved to the Loaded Data Sources pipeline.
-* Loaded Data Sources - Data sources that have been sucessfully loaded into CovidGraph should be moved into this pipeline for easy reference. Please do not close issues
+* Loaded Data Sources - Data sources that have been successfully loaded into CovidGraph should be moved into this pipeline for easy reference. Please do not close issues
 * Use Cases - A list of use cases logged as epics. Activity relating to any of the use cases should be tracked as separate issues linked to the correct epic.
 
 # Creating New issues
