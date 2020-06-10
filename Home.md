@@ -59,12 +59,11 @@ Please reach out to Axel Morgner (@amorgner:matrix.org). We need a picture and a
 
 CovidGraph has anactive Twitter and LinkedIn presence and we encourage our community to engage, promote and share news about the project.
 
-## LinkedIn
-https://www.linkedin.com/company/covidgraph/about/
+## [LinkedIn](https://www.linkedin.com/company/covidgraph/about/)
 If you are an active contributor to the project, you are welcome to add a section to their profiles to promote any work you have been doing for CovidGraph. We suggest adding a new employment section and select CovidGraph as the employer as opposed to adding a new Volunteer section as you will then appear on the people tab of CovidGraph's LinkedIn page. You can select part-time and mention in the title you choose that the role is voluntary.
 
-## Twitter
-https://twitter.com/CovidGraph
+## [Twitter](https://twitter.com/CovidGraph)
+
 
 # CovidGraph Key Contacts
 * **Martin Preusse (Kaiser & Preusse)** @mpreusse:matrix.org (Community, Data Sources)
