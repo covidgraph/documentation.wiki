@@ -3,7 +3,14 @@
 # Articles about CovidGraph
 
 ## English
+16.06.2020
+https://www.healthcareitnews.com/blog/europe/using-graphs-develop-deeper-understanding-covid-19
+
+08.06.2020
+http://www.odbms.org/blog/2020/06/fighting-covid-19-with-graphs-interview-with-alexander-jarasch/
+
 13.04.2020
+
 https://semiengineering.com/covid-19-tech-bits-april-14/
 
 23.04.2020
