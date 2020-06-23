@@ -3,6 +3,9 @@
 # Articles about CovidGraph
 
 ## English
+23.06.2020
+https://www.infoworld.com/article/3563868/the-power-of-open-source-to-fight-covid-19.html
+
 16.06.2020
 https://www.healthcareitnews.com/blog/europe/using-graphs-develop-deeper-understanding-covid-19
 
