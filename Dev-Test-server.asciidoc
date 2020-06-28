@@ -14,7 +14,7 @@ Many thanks to https://neo4j.com[Neo4j] for sponsoring this machine.
 ** 10 TB traffic / month included
 * IP address: 91.228.52.64
 * Hostname: dev.covidgraph.org
-* Neo4J Browswer: dev.covidgraph.org:7473
+* Neo4J Browser: dev.covidgraph.org:7473
 
 ## Neo4j User
 Note that the neo4j user account is restricted to members of the Data Sources room. This is to prevent any inadvertent or unannounced changes to the Graph.
