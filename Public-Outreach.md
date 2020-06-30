@@ -70,6 +70,8 @@ https://www.bigdata-insider.de/graphdatenbanken-helfen-bei-der-biomedizinischen-
 http://blog.bruggen.com/2020/04/graphistania-20-episode-6-one-with.html
 
 # Videos
+29.06.2020
+https://www.youtube.com/watch?v=V_mruweEw5k
 
 27.04.2020
 
