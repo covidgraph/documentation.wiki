@@ -41,6 +41,9 @@ https://www.computerweekly.com/news/252481355/German-diabetes-institute-uses-gra
 
 ## German
 
+02.07.2020
+https://www.laborpraxis.vogel.de/covid-19-wie-knowledge-graphen-die-forschung-antreiben-a-942689
+
 05.05.2020
 
 https://www.bigdata-insider.de/covid-19-knowledge-graph-daten-verknuepfen-gemeinsam-forschen-a-927691/ ✔
