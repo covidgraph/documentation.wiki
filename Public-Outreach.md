@@ -3,6 +3,9 @@
 # Articles about CovidGraph
 
 ## English
+07.07.2020
+https://www.bloorresearch.com/2020/07/covid-19-and-it/
+
 23.06.2020
 https://www.infoworld.com/article/3563868/the-power-of-open-source-to-fight-covid-19.html
 
