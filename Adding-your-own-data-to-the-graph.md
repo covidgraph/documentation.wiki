@@ -2,7 +2,7 @@ Thank you for contributing to the Covidgraph! This file provides some guidelines
 Feel free to use the CovidGraph Data Sources room in Matrix for any further questions.
 
 ### 1. Check which data is already in the knowledge graph
-* Check the definitive list of data sources in [ZenHub](https://app.zenhub.com/workspaces/the-covidgraph-board-5e9c02aa9ff5df3379cdec8c/board?labels=data%20source&repos=251283493,249963498,250642826&showPRs=false)
+* Check the definitive list of data sources in [GitHub](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22Type%3A+Data+Source%22)
 * If it doesn't already exist, create an issue in ZenHub in the 'covidgraph/documentation' repo (this is the default) and select the 'Data Source Template'
 * If the data source is numeric also add the `numeric` label.
 * Assign the issue to yourself and anyone else you know will be interested/working on the data source.
