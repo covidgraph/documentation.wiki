@@ -16,8 +16,8 @@
 * [List of Use Cases](https://app.zenhub.com/workspaces/the-covidgraph-board-5e9c02aa9ff5df3379cdec8c/board?labels=use%20case&repos=250642826,249955741,252452561,257212226,249677899,248512309,254379086,254310898,251283493,254353397,259324438,252660505,252680515,249963498&showPRs=false)
 * [Use Cases](https://github.com/covidgraph/documentation/wiki/Preliminary-Ideas-for-Use-Cases)
 ### Applications
+* [How to Access CovidGraph Data](https://github.com/covidgraph/documentation/wiki/How-to-Access-CovidGraph-Data)
 * [Visual Graph Explorer](https://live.yworks.com/covidgraph)
-* [Graphileon Dashboard](https://covidgraph.graphileon.com/#!/dashboard/home)
 ### Infrastructure
 * [Dev/Test server](https://github.com/covidgraph/documentation/wiki/Dev-Test-server)
 * [Production server](https://github.com/covidgraph/documentation/wiki/Database-details#production-server)
