@@ -49,7 +49,9 @@ When prompted for the password select 'Encrypted Connection'.
 
 ### CovidGraph Applications
 
-You can currently browse CovidGraph data using the [Visual Graph Explorer] (developed by [yWorks](https://www.yworks.com/)) [Additional guidance on using the Visual Graph Explorer](https://github.com/covidgraph/visual-graph-explorer/blob/master/docs/vge-guidance.md).
+You can currently browse CovidGraph data using the [Visual Graph Explorer](https://live.yworks.com/covidgraph) (developed by [yWorks](https://www.yworks.com/))
+
+[Additional guidance on using the Visual Graph Explorer](https://github.com/covidgraph/visual-graph-explorer/blob/master/docs/vge-guidance.md).
 
 With support from [yWorks](https://www.yworks.com/) and [Structr](https://structr.com/), we are actively developing a more fully featured application designed to help users find and exploit new connections in our data sets. Our road map is based on the use cases we have compiled with input from the various user groups. We always welcome additional feedback, comments, suggestions or additional developers to help out.
 

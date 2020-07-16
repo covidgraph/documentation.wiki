@@ -5,7 +5,7 @@
 [Heliomics](https://www.helomics.com/) |
 [K&P](https://kaiser-preusse.com/) |
 [Linkurious](https://linkurio.us/) |
-[Munro](https://munro.consulting) |
+[Munro](https://www.munro.consulting) |
 [Neo4j](https://neo4j.com/) |
 [Prodyna](https://www.prodyna.com/) |
 [Qnit](https://www.qnit.de/en/) |
