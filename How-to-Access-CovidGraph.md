@@ -10,7 +10,8 @@ Where a database url, username and password are required by any of the tools bel
 ### Neo4j Browser
 The quickest way to get started is to use the Neo4j browser which is available online via a read-only user account.
 
-* url: **https://covid.petesis.com:7473**
+* Production: **https://covid.petesis.com:7473**
+* Dev/Test: **https://dev.covidgraph.org:7473/**
 
 Additional guidance on using Neo4j and Cypher, including some tutorials, can be found directly in the browser under the 'doc'
 
@@ -18,7 +19,9 @@ To help you get started we have a page of [helpful queries](https://github.com/c
 
 ### Neo4j Bloom
 
-Bloom can be accessed online https://covid.petesis.com:7473/browser/bloom/
+[Neo4j Bloom](https://neo4j.com/bloom/) "is s an easy-to-use graph exploration application for visually interacting with Neo4j graphs" and can be used to access CovidGraph online.
+* Production: **https://covid.petesis.com:7473/browser/bloom/**
+* Dev/Test: **https://dev.covidgraph.org:7473/browser/bloom**
 
 ** Note that an account with full access is required to access Bloom. Please [get in touch](https://covidgraph.org/contact) if you would like to explore CovidGraph using Bloom. **
 
