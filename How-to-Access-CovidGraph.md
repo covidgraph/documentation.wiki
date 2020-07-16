@@ -13,6 +13,8 @@ Where a database url, username and password are required by any of the tools bel
 ### Neo4j User
 Note that the neo4j user account is restricted to members of the Data Sources room. This is to prevent any inadvertent or unannounced changes to the Graph.
 
+---
+
 ### Neo4j Browser
 The quickest way to get started is to use the Neo4j browser which is available online via a read-only user account.
 
