@@ -2,10 +2,16 @@ CovidGraph is an open source, open platform with a number of ways to access the 
 
 Neo4j also offer [comprehensive guidance on getting started with Cypher and Neo4j databases](https://neo4j.com/resources/).
 
+## Schema
+The schema describes the structure of the graph data. To get the most out of CovidGraph it is helpful to understand what kind of data it contains and how it is connected. The linked schema diagram was created by [yWorks](https://www.yworks.com/) with yEd Live and can be viewed in an [interactive diagram editor provided by yWorks.](https://www.yworks.com/yed-live/?file=https://gist.githubusercontent.com/yGuy/27c2412bbf0724464c396fe2dc2a6851/raw/1bbd411619478ba1d500cea079de4d25ce947707/CovidGraphSchemaCleaned)
+
 ### Connection Settings
 Where a database url, username and password are required by any of the tools below, use the bolt connection string and account details from either of the following:
 * [Production Server](https://github.com/covidgraph/documentation/wiki/Database-details#production-server)
 * [Dev/Test Server](https://github.com/covidgraph/documentation/wiki/Dev-Test-server)
+
+### Neo4j User
+Note that the neo4j user account is restricted to members of the Data Sources room. This is to prevent any inadvertent or unannounced changes to the Graph.
 
 ### Neo4j Browser
 The quickest way to get started is to use the Neo4j browser which is available online via a read-only user account.
@@ -25,9 +31,13 @@ To help you get started we have a page of [helpful queries](https://github.com/c
 
 **Note that an account with full access is required to access Bloom. Please [get in touch](https://covidgraph.org/contact) if you would like to explore CovidGraph using Bloom.**
 
-### Neo4j Desktop
+### Neo4j Desktop Client
 
 The Neo4j desktop can be downloaded for free from the [Neo4j website.](https://neo4j.com/download/) and offers additional features to the online Neo4j browser.
+
+Note that the desktop uses the 4.0 javascript client while the database is 3.5.x. As a result please use [version 1.2.6 or later](https://neo4j.com/download-center/#desktop) and **use the Bolt connection specified above** Otherwise the driver uses 4.0's autodiscovery to determine if it's a cluster or single instance. Using bolt:// enforces single instance mode.
+
+When prompted for the password select 'Encrypted Connection'.
 
 ### yWorks Data Explorer for Neo4j
 * url: https://www.yworks.com/neo4j-explorer/
