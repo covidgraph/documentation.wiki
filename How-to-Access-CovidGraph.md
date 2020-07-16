@@ -3,10 +3,9 @@ CovidGraph is an open source, open platform with a number of ways to access the 
 Neo4j also offer [comprehensive guidance on getting started with Cypher and Neo4j databases](https://neo4j.com/resources/).
 
 ### Connection Settings
-Where a database url, username and password are required by any of the tools below, the following should be used:
-* Bolt URL: bolt://covid.petesis.com:7687
-* user: **public**
-* password: **corona**
+Where a database url, username and password are required by any of the tools below, use the bolt connection string and account details from either of the following:
+* [Production Server](https://github.com/covidgraph/documentation/wiki/Database-details#production-server)
+* [Dev/Test Server](https://github.com/covidgraph/documentation/wiki/Dev-Test-server)
 
 ### Neo4j Browser
 The quickest way to get started is to use the Neo4j browser which is available online via a read-only user account.
