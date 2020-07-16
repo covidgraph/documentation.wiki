@@ -2,7 +2,7 @@ CovidGraph is an open source, open platform with a number of ways to access the 
 
 Neo4j also offer [comprehensive guidance on getting started with Cypher and Neo4j databases](https://neo4j.com/resources/).
 
-## Schema
+### Schema
 The schema describes the structure of the graph data. To get the most out of CovidGraph it is helpful to understand what kind of data it contains and how it is connected. The linked schema diagram was created by [yWorks](https://www.yworks.com/) with yEd Live and can be viewed in an [interactive diagram editor provided by yWorks.](https://www.yworks.com/yed-live/?file=https://gist.githubusercontent.com/yGuy/27c2412bbf0724464c396fe2dc2a6851/raw/1bbd411619478ba1d500cea079de4d25ce947707/CovidGraphSchemaCleaned)
 
 ### Connection Settings
