@@ -1,6 +1,6 @@
 ### Server Status
-* [Production server](https://github.com/covidgraph/documentation/wiki/Database-details#production-server): OK
-* [Dev/Test server](https://github.com/covidgraph/documentation/wiki/Dev-Test-server): Some bugs are currently in the dataloading pipeline, due to changing source data. DEV will be in a inconsistent state the next hours/days. When all is fixed we can start a new loading-run. Keep an eye on the main CovidGraph Riot channel for updates. (06/07/2020)
+* [Production server](https://github.com/covidgraph/documentation/wiki/Production-Server): OK
+* [Dev/Test server](https://github.com/covidgraph/documentation/wiki/Dev-Test-server): OK
 
 ***
 ### Welcome to the [Covid*Graph Project](https://covidgraph.org)
