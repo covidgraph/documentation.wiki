@@ -8,11 +8,11 @@
 
 # Communication
 
-We use [Matrix](https://matrix.org/) to communicate. It's a free and federated Slack. [Riot](https://about.riot.im/) is the standard client for Matrix and there is ample [online guidance](https://www.snoyman.com/blog/2018/05/guide-to-matrix-riot).
+We use [Matrix](https://matrix.org/) to communicate. It's a free and federated Slack. [Element](https://element.io/),formerly Riot, is the standard client for Matrix and there is ample [online guidance](https://www.snoyman.com/blog/2018/05/guide-to-matrix-riot).
 
 #### How to get started:
 
-1. Download Riot or start the web app: [https://about.riot.im/downloads](https://about.riot.im/downloads)
+1. Download Element or start the web app: https://element.io/get-started
 2. When asked to login/signup: create a free account on the matrix.org homeserver
 3. To join our main room, click 'explore', search for our room and then click join: `#covidgraph:meet.dzd-ev.de`
 
