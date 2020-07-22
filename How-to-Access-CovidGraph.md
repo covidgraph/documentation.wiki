@@ -7,7 +7,7 @@ The schema describes the structure of the graph data. To get the most out of Cov
 
 ### Connection Settings
 Where a database url, username and password are required by any of the tools below, use the bolt connection string and account details from either of the following:
-* [Production Server](https://github.com/covidgraph/documentation/wiki/Database-details#production-server)
+* [Production Server](https://github.com/covidgraph/documentation/wiki/Production-Server)
 * [Dev/Test Server](https://github.com/covidgraph/documentation/wiki/Dev-Test-server)
 
 ### Neo4j User
