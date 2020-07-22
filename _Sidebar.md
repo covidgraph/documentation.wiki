@@ -19,4 +19,4 @@
 * [Visual Graph Explorer](https://live.yworks.com/covidgraph)
 ### Infrastructure
 * [Dev/Test server](https://github.com/covidgraph/documentation/wiki/Dev-Test-server)
-* [Production server](https://github.com/covidgraph/documentation/wiki/Database-details#production-server)
+* [Production server](https://github.com/covidgraph/documentation/wiki/Production-Server)
