@@ -44,6 +44,9 @@ https://www.computerweekly.com/news/252481355/German-diabetes-institute-uses-gra
 
 ## German
 
+23.07.2020
+Datenbankspektrum mentions CovidGraph along a Neo4j Graph Data Science news piece. (no online link)
+
 02.07.2020
 https://www.laborpraxis.vogel.de/covid-19-wie-knowledge-graphen-die-forschung-antreiben-a-942689
 
