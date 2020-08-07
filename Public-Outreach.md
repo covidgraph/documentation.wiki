@@ -43,6 +43,8 @@ https://www.computerweekly.com/news/252481355/German-diabetes-institute-uses-gra
 
 
 ## German
+07.08.2020
+VDI Nachrichten dedicated article on Covid*Graph with interviews of Martin and AlexanderJ (no online link yet)
 
 23.07.2020
 Datenbankspektrum mentions CovidGraph along a Neo4j Graph Data Science news piece. (no online link)
