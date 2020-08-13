@@ -56,6 +56,9 @@ https://www.laborpraxis.vogel.de/covid-19-wie-knowledge-graphen-die-forschung-an
 
 https://www.bigdata-insider.de/covid-19-knowledge-graph-daten-verknuepfen-gemeinsam-forschen-a-927691/ ✔
 
+29.04.2020
+https://www.ztg-nrw.de/2020/04/projekt-covidgraph-fokussiert-auf-wissensvisualisierung/
+
 28.04.2020
 
 https://e-health-com.de/details-news/covid-wissen-wird-sichtbar/ ✔
