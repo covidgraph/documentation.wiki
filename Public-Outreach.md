@@ -3,6 +3,9 @@
 # Articles about CovidGraph
 
 ## English
+12.08.2020
+https://www.s-cubed-global.com/news/covidgraph-nerds-response-to-the-pandemic
+
 07.07.2020
 https://www.bloorresearch.com/2020/07/covid-19-and-it/
 
