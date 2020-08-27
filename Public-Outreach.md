@@ -46,6 +46,10 @@ https://www.computerweekly.com/news/252481355/German-diabetes-institute-uses-gra
 
 
 ## German
+27.08.2020 
+Diabetes Zeitung
+https://www.deutsche-diabetes-gesellschaft.de/fileadmin/user_upload/09_Presse/diabetes_Zeitung/2020/20200817_MTD_DDG_2020_07-08_kl.pdf
+
 07.08.2020
 VDI Nachrichten dedicated article on Covid*Graph with interviews of Martin and AlexanderJ (no online link yet)
 
