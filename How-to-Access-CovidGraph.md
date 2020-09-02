@@ -28,8 +28,8 @@ To help you get started we have a page of [helpful queries](https://github.com/c
 ### Neo4j Bloom
 
 [Neo4j Bloom](https://neo4j.com/bloom/) "_is s an easy-to-use graph exploration application for visually interacting with Neo4j graphs_" and can be used to access CovidGraph online.
-* Production: **https://covid.petesis.com:7473/browser/bloom/**
-* Dev/Test: **http://db-dev.covidgraph.org:7473/browser/bloom**
+* Production: **https://db.covidgraph.org/browser/bloom/**
+* Dev/Test: **https://db-dev.covidgraph.org/browser/bloom**
 
 **Note that an account with full access is required to access Bloom. Please [get in touch](https://covidgraph.org/contact) if you would like to explore CovidGraph using Bloom.**
 
