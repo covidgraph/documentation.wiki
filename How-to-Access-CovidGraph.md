@@ -18,8 +18,8 @@ Note that the neo4j user account is restricted to members of the Data Sources ro
 ### Neo4j Browser
 The quickest way to get started is to use the Neo4j browser which is available online via a read-only user account.
 
-* Production: **https://covid.petesis.com:7473**
-* Dev/Test: **http://db-dev.covidgraph.org:7473/**
+* Production: **https://db.covidgraph.org**
+* Dev/Test: **https://db-dev.covidgraph.org**
 
 Additional guidance on using Neo4j and Cypher, including some tutorials, can be found directly in the browser under the 'doc'
 
