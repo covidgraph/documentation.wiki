@@ -3,6 +3,9 @@
 # Articles about CovidGraph
 
 ## English
+23.09.2020
+https://www.digitalhealth.net/2020/09/could-better-connecting-of-data-lead-to-a-cure-for-covid-19/
+
 12.08.2020
 https://www.s-cubed-global.com/news/covidgraph-nerds-response-to-the-pandemic
 
