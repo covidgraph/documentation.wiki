@@ -3,6 +3,9 @@
 # Articles about CovidGraph
 
 ## English
+22.10.2020
+https://issuu.com/mark123/docs/2020-jcs-5-october-web_compressed/s/11152702
+
 23.09.2020
 https://www.digitalhealth.net/2020/09/could-better-connecting-of-data-lead-to-a-cure-for-covid-19/
 
