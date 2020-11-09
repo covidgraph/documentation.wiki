@@ -7,7 +7,7 @@
 * [Conventions](https://github.com/covidgraph/documentation/wiki/Conventions)
 * [Data Presentation](https://github.com/covidgraph/documentation/wiki/Data-Presentation)
 ### Data Sources
-* [List of Data Sources](https://github.com/covidgraph/documentation/issues?q=is%3Aopen+is%3Aissue+label%3A%22Type%3A+Data+Source%22)
+* [List of Data Sources](https://github.com/covidgraph/documentation/issues?q=label%3A%22Type%3A+Data+Source%22+label%3A%22Status%3A+In+Prod%22)
 * [Adding Data Sources](https://github.com/covidgraph/documentation/wiki/Adding-your-own-data-to-the-graph)
 * [Data Template](https://github.com/covidgraph/data_template)
 * [Helpful Queries](https://github.com/covidgraph/documentation/blob/master/helpful-queries.md)
