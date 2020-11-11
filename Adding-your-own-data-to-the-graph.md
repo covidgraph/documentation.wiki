@@ -24,3 +24,34 @@ Feel free to use the CovidGraph Data Sources room in Matrix for any further ques
 * Re-use existing node labels and relationship types if possible. If not possible, document the usecase for your node label and relationship.
 * Create indexes/constraints if necessary. This will make the data faster to search, and also ensure quality (e.g. a given property must exist)
 * New to graph data modeling? There’s some great material out there on which pitfalls to avoid: https://neo4j.com/blog/data-modeling-pitfalls/
+### 6. Add to GraphQL API
+* The new database schema should be added to the GraphQL API schema here: [https://github.com/Covid19-GraphQL/covid-graph-graphql](https://github.com/Covid19-GraphQL/covid-graph-graphql)
+* Add "descriptions" to the schema ([spec here](https://spec.graphql.org/June2018/#sec-Descriptions)), to elaborate in the entities. Template:
+
+```graphql
+"""
+The first sentence should be a brief standalone summary as it may 
+be pulled out as a short description.
+
+Explain what this node represents, why it is in the covid graph 
+(if that makes sense in this context). 
+
+More important nodes will likely require more information.
+
+Note the important relationships, though details of each relation can 
+be stated in the description for the relationship fields.
+
+The comments are in markdown so you can include _formatting_ or 
+[links](#)
+"""
+type NodeLabelInPascalCase{
+  "Single line description"
+  primaryId: String!
+
+  """
+  What is this property? Maybe an example of it.
+  e.g.: ABC123
+  """
+  anotherPropertyInCamelCase: String
+}
+```
