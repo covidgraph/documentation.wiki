@@ -51,7 +51,15 @@ type NodeLabelInPascalCase{
   """
   What is this property? Maybe an example of it.
   e.g.: ABC123
+  If this is a relation field, state 
   """
-  anotherPropertyInCamelCase: String
+  propertyInCamelCase: String
+
+  """
+  This is relation field that links to another node. Mention cardinality 
+  (eg one to many), mention what it looks like in the real data: e.g.
+  if its "1 to many", how many is usual? 2? 2000?
+  """
+  myFirstRelationship: [AnotherNode]
 }
 ```
