@@ -36,7 +36,8 @@ be pulled out as a short description.
 Explain what this node represents, why it is in the covid graph 
 (if that makes sense in this context). 
 
-More important nodes will likely require more information.
+More important nodes will likely require more information. Aim to
+adequately describe the entities to a complete newcomer to the project.
 
 Note the important relationships, though details of each relation can 
 be stated in the description for the relationship fields.
@@ -51,7 +52,6 @@ type NodeLabelInPascalCase{
   """
   What is this property? Maybe an example of it.
   e.g.: ABC123
-  If this is a relation field, state 
   """
   propertyInCamelCase: String
 
@@ -61,5 +61,7 @@ type NodeLabelInPascalCase{
   if its "1 to many", how many is usual? 2? 2000?
   """
   myFirstRelationship: [AnotherNode]
+
+  thisFieldSpeaksForItself: String
 }
 ```
