@@ -62,4 +62,38 @@ Maintainer(s): Tim
 
 ## Clinical Trials 
 
-... TBC
+From ClinicalTrials.gov
+
+Repo URL: [https://github.com/covidgraph/data_clinical-trials-gov](https://github.com/covidgraph/data_clinical-trials-gov)
+
+Primary nodes: Clinical Trial
+
+Maintainer(s): Kirsten
+
+## Biobase
+
+?
+
+Maintainer(s): Martin?
+
+## helomics/data_hetionet
+
+?
+
+https://github.com/helomics/data_hetionet
+
+# Processing pipelines
+
+These pipelines do not add to the graph from an external source, instead they do some processing on the data in the graph and add to the graph from those results.
+
+## Fragmentize Text
+
+Repo URL: [https://github.com/covidgraph/graph-processing_fragmentize_text](https://github.com/covidgraph/graph-processing_fragmentize_text)
+
+Maintainer(s): Martin?
+
+## Text gene match
+
+Repo URL: [https://github.com/covidgraph/graph-processing_text_gene_match](https://github.com/covidgraph/graph-processing_text_gene_match)
+
+Maintainer(s): Martin?
