@@ -1,6 +1,6 @@
 ### Server Status
 * [Production server](https://github.com/covidgraph/documentation/wiki/Production-Server): OK
-* [Dev/Test server](https://github.com/covidgraph/documentation/wiki/Dev-Test-server): 03.09.2020 - Construction works
+* [Dev/Test server](https://github.com/covidgraph/documentation/wiki/Dev-Test-server): OK
 
 ***
 ### Welcome to the [Covid*Graph Project](https://covidgraph.org)
