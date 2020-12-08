@@ -1,8 +1,7 @@
 [Aarhus University](https://international.au.dk/) |
 [DZD](https://www.dzd-ev.de/en/) |
 [GraphAware](https://graphaware.com/) |
-[Graphileon](https://graphileon.com/) |
-[Heliomics](https://www.helomics.com/) |
+[Helomics](https://www.helomics.com/) |
 [K&P](https://kaiser-preusse.com/) |
 [Linkurious](https://linkurio.us/) |
 [Munro](https://www.munro.consulting) |
