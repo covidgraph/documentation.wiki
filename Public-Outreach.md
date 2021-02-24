@@ -3,6 +3,9 @@
 # Articles about CovidGraph
 
 ## English
+16.02.2021
+https://www.zdnet.com/article/data-meets-science-open-access-code-datasets-and-knowledge-graphs-for-machine-learning-research-and-beyond/
+
 22.10.2020
 https://issuu.com/mark123/docs/2020-jcs-5-october-web_compressed/s/11152702
 
